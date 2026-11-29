@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "baseline_days": [
-    "2026-11-21",
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
   ],
   "data_source": "LunarCrush coin-list snapshots (reported 24h volume)",
   "scope_warning": "Tracked-universe and named-sector baskets are NOT comprehensive market spot volume, nor deduplicated exchange trade volume.",
@@ -17,30 +17,30 @@
       "segment": "Tracked universe proxy",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.7842,
-      "current_volume": 123850797334.57,
-      "baseline_volume": 157931035843.41,
-      "coverage": 0.9996,
+      "multiple": 0.5083,
+      "current_volume": 68542009358.01,
+      "baseline_volume": 134837937885.8,
+      "coverage": 0.9991,
       "top_contributors": [
         {
           "symbol": "USDT",
-          "volume": 51137747257.71
+          "volume": 30313148395.9
         },
         {
           "symbol": "BTC",
-          "volume": 27113276915.93
-        },
-        {
-          "symbol": "USDC",
-          "volume": 13485795196.32
+          "volume": 12907791546.14
         },
         {
           "symbol": "ETH",
-          "volume": 10402759510.41
+          "volume": 6109431413.0
+        },
+        {
+          "symbol": "USDC",
+          "volume": 5195064586.46
         },
         {
           "symbol": "SOL",
-          "volume": 2247532748.3
+          "volume": 1515353289.33
         }
       ],
       "classification": "NO ALERT",
@@ -59,14 +59,14 @@
       "segment": "BTC",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.6803,
-      "current_volume": 27113276915.93,
-      "baseline_volume": 39853570587.0,
+      "multiple": 0.3942,
+      "current_volume": 12907791546.14,
+      "baseline_volume": 32742200149.94,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "BTC",
-          "volume": 27113276915.93
+          "volume": 12907791546.14
         }
       ],
       "classification": "NO ALERT",
@@ -85,14 +85,14 @@
       "segment": "ETH",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.77,
-      "current_volume": 10402759510.41,
-      "baseline_volume": 13510879492.5,
+      "multiple": 0.5469,
+      "current_volume": 6109431413.0,
+      "baseline_volume": 11171039412.93,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "ETH",
-          "volume": 10402759510.41
+          "volume": 6109431413.0
         }
       ],
       "classification": "NO ALERT",
@@ -111,30 +111,30 @@
       "segment": "DeFi basket",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.923,
-      "current_volume": 653488164.24,
-      "baseline_volume": 708022263.69,
+      "multiple": 0.5428,
+      "current_volume": 357881719.8,
+      "baseline_volume": 659284941.37,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "UNI",
-          "volume": 361391394.4
+          "volume": 156152653.91
         },
         {
           "symbol": "AAVE",
-          "volume": 174153892.17
+          "volume": 97652925.93
         },
         {
           "symbol": "LDO",
-          "volume": 39148813.76
-        },
-        {
-          "symbol": "JST",
-          "volume": 27261271.73
+          "volume": 40307338.13
         },
         {
           "symbol": "CRV",
-          "volume": 23134838.71
+          "volume": 20403224.8
+        },
+        {
+          "symbol": "JST",
+          "volume": 19868925.12
         }
       ],
       "classification": "NO ALERT",
@@ -153,30 +153,30 @@
       "segment": "AI basket",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.9419,
-      "current_volume": 388152712.44,
-      "baseline_volume": 412114083.01,
+      "multiple": 0.7798,
+      "current_volume": 300547391.45,
+      "baseline_volume": 385407229.77,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "FET",
-          "volume": 147679202.84
-        },
-        {
-          "symbol": "TAO",
-          "volume": 90260841.76
+          "volume": 106990098.19
         },
         {
           "symbol": "ARKM",
-          "volume": 63440687.79
+          "volume": 70270505.52
+        },
+        {
+          "symbol": "TAO",
+          "volume": 68657444.36
         },
         {
           "symbol": "VIRTUAL",
-          "volume": 40215695.03
+          "volume": 27481678.76
         },
         {
           "symbol": "RENDER",
-          "volume": 31086737.69
+          "volume": 14433907.25
         }
       ],
       "classification": "NO ALERT",
@@ -195,30 +195,30 @@
       "segment": "NFT/Gaming basket",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.9531,
-      "current_volume": 201080710.86,
-      "baseline_volume": 210964828.96,
+      "multiple": 0.9266,
+      "current_volume": 185185492.3,
+      "baseline_volume": 199860099.87,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "BLUR",
-          "volume": 93357003.01
+          "volume": 112400840.36
         },
         {
           "symbol": "GALA",
-          "volume": 35188653.9
-        },
-        {
-          "symbol": "SAND",
-          "volume": 15832307.98
+          "volume": 21422701.47
         },
         {
           "symbol": "IMX",
-          "volume": 13142445.47
+          "volume": 13434739.06
+        },
+        {
+          "symbol": "SAND",
+          "volume": 10994214.41
         },
         {
           "symbol": "AXS",
-          "volume": 12523155.36
+          "volume": 9965438.58
         }
       ],
       "classification": "NO ALERT",
@@ -237,30 +237,30 @@
       "segment": "Layer 1 basket",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.7647,
-      "current_volume": 13844552521.59,
-      "baseline_volume": 18105358629.15,
+      "multiple": 0.5536,
+      "current_volume": 8407891812.5,
+      "baseline_volume": 15186688431.94,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "ETH",
-          "volume": 10402759510.41
+          "volume": 6109431413.0
         },
         {
           "symbol": "SOL",
-          "volume": 2247532748.3
+          "volume": 1515353289.33
         },
         {
           "symbol": "NEAR",
-          "volume": 442664495.01
+          "volume": 231692226.07
         },
         {
           "symbol": "SUI",
-          "volume": 244514323.92
+          "volume": 180449333.6
         },
         {
           "symbol": "AVAX",
-          "volume": 227533970.7
+          "volume": 166407675.07
         }
       ],
       "classification": "NO ALERT",
@@ -279,30 +279,30 @@
       "segment": "Layer 2 basket",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.7213,
-      "current_volume": 90916044.68,
-      "baseline_volume": 126037793.1,
+      "multiple": 1.3242,
+      "current_volume": 149004315.09,
+      "baseline_volume": 112520886.29,
       "coverage": 1.0,
       "top_contributors": [
         {
-          "symbol": "ARB",
-          "volume": 52070047.05
+          "symbol": "OP",
+          "volume": 98604277.97
         },
         {
-          "symbol": "OP",
-          "volume": 28849466.47
+          "symbol": "ARB",
+          "volume": 40475346.81
         },
         {
           "symbol": "ZK",
-          "volume": 5008769.51
+          "volume": 4641549.81
         },
         {
           "symbol": "MANTA",
-          "volume": 3391416.55
+          "volume": 3888571.18
         },
         {
           "symbol": "METIS",
-          "volume": 1596345.1
+          "volume": 1394569.32
         }
       ],
       "classification": "NO ALERT",
@@ -321,30 +321,30 @@
       "segment": "Memecoin basket",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 0.7759,
-      "current_volume": 512001464.27,
-      "baseline_volume": 659851023.77,
+      "multiple": 0.6033,
+      "current_volume": 339619804.17,
+      "baseline_volume": 562942088.14,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "DOGE",
-          "volume": 424969577.61
+          "volume": 281564875.96
         },
         {
           "symbol": "SHIB",
-          "volume": 46425400.13
+          "volume": 28747139.3
         },
         {
           "symbol": "BONK",
-          "volume": 23228234.6
+          "volume": 13964610.18
         },
         {
           "symbol": "FLOKI",
-          "volume": 15259906.98
+          "volume": 13646266.19
         },
         {
           "symbol": "BRETT",
-          "volume": 2118344.95
+          "volume": 1696912.54
         }
       ],
       "classification": "NO ALERT",
@@ -363,30 +363,30 @@
       "segment": "RWA basket",
       "source": "LunarCrush 24h reported-volume proxy",
       "status": "READY",
-      "multiple": 1.0874,
-      "current_volume": 478096669.18,
-      "baseline_volume": 439684080.42,
+      "multiple": 1.0095,
+      "current_volume": 420634421.64,
+      "baseline_volume": 416691008.96,
       "coverage": 1.0,
       "top_contributors": [
         {
           "symbol": "LINK",
-          "volume": 279655551.16
-        },
-        {
-          "symbol": "CFG",
-          "volume": 94625564.18
+          "volume": 203560839.98
         },
         {
           "symbol": "ONDO",
-          "volume": 74318535.55
+          "volume": 149398194.19
+        },
+        {
+          "symbol": "CFG",
+          "volume": 43472808.71
         },
         {
           "symbol": "PENDLE",
-          "volume": 28274545.03
+          "volume": 23725744.83
         },
         {
           "symbol": "POLYX",
-          "volume": 1084807.96
+          "volume": 313813.16
         }
       ],
       "classification": "NO ALERT",
