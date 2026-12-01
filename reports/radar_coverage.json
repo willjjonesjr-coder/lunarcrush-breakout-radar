@@ -1,48 +1,49 @@
 {
-  "as_of": "2026-11-30T10:52:36.304911+00:00",
+  "as_of": "2026-12-01T18:25:25.167513+00:00",
   "history_candidates": 300,
-  "visible_candidates": 5253,
-  "outside_history_budget": 4953,
+  "visible_candidates": 5246,
+  "outside_history_budget": 4946,
   "data_status_counts": {
-    "NOT ANALYZED": 4953,
-    "COMPLETE": 232,
-    "PARTIAL HISTORY": 45,
+    "NOT ANALYZED": 4946,
+    "COMPLETE": 230,
+    "PARTIAL HISTORY": 47,
     "INSUFFICIENT DATA": 23
   },
   "scored_candidates": 277,
   "finalists": 15,
-  "separated_assets": 131,
+  "separated_assets": 132,
   "missing_feature_counts": {
-    "social_accel": 7,
-    "contributor_accel": 7,
-    "engagement_accel": 7,
-    "sentiment_change": 10,
-    "social_dominance_change": 6,
+    "social_accel": 6,
+    "contributor_accel": 6,
+    "engagement_accel": 6,
+    "sentiment_change": 12,
+    "social_dominance_change": 7,
     "volume_accel": 8,
-    "social_price_divergence": 8,
+    "social_price_divergence": 6,
     "galaxy_score_change": 6,
-    "price_change_7d": 6,
+    "price_change_7d": 5,
     "spam_change": 16,
-    "volume_daily_accel": 7,
-    "engagement_daily_accel": 6,
-    "last_price": 1
+    "last_price": 1,
+    "volume_daily_accel": 6,
+    "engagement_daily_accel": 7
   },
   "history_missing_field_counts": {
     "sentiment": 30,
-    "spam": 60,
+    "spam": 61,
     "contributors_active": 11,
     "interactions": 11,
     "posts_active": 11,
-    "social_dominance": 10,
-    "galaxy_score": 8,
-    "close": 7,
-    "volume_24h": 8
+    "social_dominance": 12,
+    "galaxy_score": 7,
+    "usable_history": 1,
+    "close": 6,
+    "volume_24h": 7
   },
   "daily_spike_counts": {
-    "NONE": 226,
-    "VOLUME": 33,
-    "ENGAGEMENT": 25,
-    "VOLUME + ENGAGEMENT": 9,
-    "INSUFFICIENT DATA": 7
+    "NONE": 223,
+    "VOLUME": 32,
+    "ENGAGEMENT": 26,
+    "VOLUME + ENGAGEMENT": 13,
+    "INSUFFICIENT DATA": 6
   }
 }
