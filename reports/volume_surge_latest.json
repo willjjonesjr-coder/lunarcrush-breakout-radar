@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "baseline_days": [
-    "2026-11-24",
-    "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
   ],
   "data_source": "LunarCrush coin-list snapshots (reported 24h volume)",
   "scope_warning": "Tracked-universe and named-sector baskets are NOT comprehensive market spot volume, nor deduplicated exchange trade volume.",
@@ -16,37 +16,17 @@
     {
       "segment": "Tracked universe proxy",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.1288,
-      "current_volume": 143575193883.61,
-      "baseline_volume": 127197807490.46,
-      "coverage": 0.9997,
-      "top_contributors": [
-        {
-          "symbol": "USDT",
-          "volume": 61712486121.19
-        },
-        {
-          "symbol": "BTC",
-          "volume": 33386907439.25
-        },
-        {
-          "symbol": "USDC",
-          "volume": 13410654344.57
-        },
-        {
-          "symbol": "ETH",
-          "volume": 12373662354.46
-        },
-        {
-          "symbol": "SOL",
-          "volume": 2282809984.67
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -58,21 +38,17 @@
     {
       "segment": "BTC",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.1376,
-      "current_volume": 33386907439.25,
-      "baseline_volume": 29348251436.59,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "BTC",
-          "volume": 33386907439.25
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -84,21 +60,17 @@
     {
       "segment": "ETH",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.163,
-      "current_volume": 12373662354.46,
-      "baseline_volume": 10639477539.22,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "ETH",
-          "volume": 12373662354.46
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -110,37 +82,17 @@
     {
       "segment": "DeFi basket",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.0021,
-      "current_volume": 622850892.07,
-      "baseline_volume": 621568796.55,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "UNI",
-          "volume": 333001596.25
-        },
-        {
-          "symbol": "AAVE",
-          "volume": 157010821.86
-        },
-        {
-          "symbol": "JST",
-          "volume": 40086087.68
-        },
-        {
-          "symbol": "LDO",
-          "volume": 39340236.34
-        },
-        {
-          "symbol": "CRV",
-          "volume": 24857701.31
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -152,37 +104,17 @@
     {
       "segment": "AI basket",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 0.9605,
-      "current_volume": 384175705.68,
-      "baseline_volume": 399988619.29,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "FET",
-          "volume": 133549456.28
-        },
-        {
-          "symbol": "TAO",
-          "volume": 106252546.04
-        },
-        {
-          "symbol": "ARKM",
-          "volume": 78519191.65
-        },
-        {
-          "symbol": "VIRTUAL",
-          "volume": 31867393.2
-        },
-        {
-          "symbol": "RENDER",
-          "volume": 17642032.7
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -194,37 +126,17 @@
     {
       "segment": "NFT/Gaming basket",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.0374,
-      "current_volume": 214511847.14,
-      "baseline_volume": 206777904.1,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "BLUR",
-          "volume": 128612908.24
-        },
-        {
-          "symbol": "GALA",
-          "volume": 22949040.77
-        },
-        {
-          "symbol": "AXS",
-          "volume": 14634616.91
-        },
-        {
-          "symbol": "IMX",
-          "volume": 13493585.55
-        },
-        {
-          "symbol": "SAND",
-          "volume": 12811679.58
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -236,37 +148,17 @@
     {
       "segment": "Layer 1 basket",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.1207,
-      "current_volume": 16214841030.04,
-      "baseline_volume": 14468693725.86,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "ETH",
-          "volume": 12373662354.46
-        },
-        {
-          "symbol": "SOL",
-          "volume": 2282809984.67
-        },
-        {
-          "symbol": "NEAR",
-          "volume": 640902709.65
-        },
-        {
-          "symbol": "AVAX",
-          "volume": 284958491.66
-        },
-        {
-          "symbol": "SUI",
-          "volume": 260224697.65
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -278,37 +170,17 @@
     {
       "segment": "Layer 2 basket",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.1475,
-      "current_volume": 136251910.06,
-      "baseline_volume": 118738490.65,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "ARB",
-          "volume": 92239323.03
-        },
-        {
-          "symbol": "OP",
-          "volume": 33105518.34
-        },
-        {
-          "symbol": "ZK",
-          "volume": 5959550.86
-        },
-        {
-          "symbol": "MANTA",
-          "volume": 3365398.66
-        },
-        {
-          "symbol": "METIS",
-          "volume": 1582119.17
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -320,37 +192,17 @@
     {
       "segment": "Memecoin basket",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 1.0886,
-      "current_volume": 600516166.78,
-      "baseline_volume": 551637007.97,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "DOGE",
-          "volume": 504001240.69
-        },
-        {
-          "symbol": "SHIB",
-          "volume": 50067455.96
-        },
-        {
-          "symbol": "BONK",
-          "volume": 26911459.68
-        },
-        {
-          "symbol": "FLOKI",
-          "volume": 15933810.1
-        },
-        {
-          "symbol": "BRETT",
-          "volume": 3602200.35
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",
@@ -362,37 +214,17 @@
     {
       "segment": "RWA basket",
       "source": "LunarCrush 24h reported-volume proxy",
-      "status": "READY",
-      "multiple": 0.9417,
-      "current_volume": 419586334.73,
-      "baseline_volume": 445550540.62,
-      "coverage": 1.0,
-      "top_contributors": [
-        {
-          "symbol": "LINK",
-          "volume": 302288055.34
-        },
-        {
-          "symbol": "ONDO",
-          "volume": 79774390.19
-        },
-        {
-          "symbol": "PENDLE",
-          "volume": 30001884.46
-        },
-        {
-          "symbol": "CFG",
-          "volume": 6695439.96
-        },
-        {
-          "symbol": "POLYX",
-          "volume": 630911.31
-        }
-      ],
+      "status": "INSUFFICIENT BASELINE",
+      "multiple": null,
+      "current_volume": null,
+      "baseline_volume": null,
+      "coverage": 0,
+      "top_contributors": [],
       "classification": "NO ALERT",
       "notification_readiness": {
         "eligible_for_push": false,
         "reasons": [
+          "seven-day baseline or coverage not ready",
           "surge threshold not met",
           "not verified as exchange-wide spot or approved ID sector basket",
           "independent confirmation not verified",

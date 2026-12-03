@@ -1,39 +1,39 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "baseline": {
     "required_dates": [
-      "2026-11-24",
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
     ],
     "present_dates": [
-      "2026-11-24",
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
-    "missing_dates": [],
-    "ready": true,
-    "ready_segments": [
-      "Tracked universe proxy",
-      "BTC",
-      "ETH",
-      "DeFi basket",
-      "AI basket",
-      "NFT/Gaming basket",
-      "Layer 1 basket",
-      "Layer 2 basket",
-      "Memecoin basket",
-      "RWA basket"
+    "missing_dates": [
+      "2026-12-02"
     ],
+    "ready": false,
+    "ready_segments": [],
     "blocked_segments": {
+      "Tracked universe proxy": "INSUFFICIENT BASELINE",
+      "BTC": "INSUFFICIENT BASELINE",
+      "ETH": "INSUFFICIENT BASELINE",
+      "DeFi basket": "INSUFFICIENT BASELINE",
+      "AI basket": "INSUFFICIENT BASELINE",
+      "NFT/Gaming basket": "INSUFFICIENT BASELINE",
+      "Layer 1 basket": "INSUFFICIENT BASELINE",
+      "Layer 2 basket": "INSUFFICIENT BASELINE",
+      "Memecoin basket": "INSUFFICIENT BASELINE",
+      "RWA basket": "INSUFFICIENT BASELINE",
       "DeFi basket (vetted IDs)": "INSUFFICIENT BASELINE",
       "AI basket (vetted IDs)": "INSUFFICIENT BASELINE",
       "NFT/Gaming basket (vetted IDs)": "INSUFFICIENT BASELINE",
@@ -51,16 +51,16 @@
     "insufficient": 23,
     "complete_pct": 76.7,
     "missing_fields": {
-      "sentiment": 30,
-      "spam": 61,
-      "contributors_active": 11,
-      "interactions": 11,
-      "posts_active": 11,
-      "social_dominance": 12,
-      "galaxy_score": 7,
-      "usable_history": 1,
-      "close": 6,
-      "volume_24h": 7
+      "sentiment": 31,
+      "spam": 62,
+      "contributors_active": 15,
+      "interactions": 15,
+      "posts_active": 15,
+      "social_dominance": 15,
+      "galaxy_score": 10,
+      "close": 9,
+      "volume_24h": 10,
+      "usable_history": 1
     }
   },
   "next_actions": [
