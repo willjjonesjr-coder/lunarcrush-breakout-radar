@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "verified_inventory_records": 47,
   "fresh_eligible_inventory": 47,
-  "verified_in_current_300": 41,
-  "ema_evaluable_in_current_300": 41,
-  "off_universe_fresh_eligible": 6,
-  "off_universe_technical_confirmed": 1,
+  "verified_in_current_300": 39,
+  "ema_evaluable_in_current_300": 39,
+  "off_universe_fresh_eligible": 8,
+  "off_universe_technical_confirmed": 0,
   "alert_policy": "Report only. Off-universe technical results never qualify for alerts or rankings.",
   "assets": [
     {
@@ -14,7 +14,7 @@
       "pair": "BTC/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -25,7 +25,7 @@
       "pair": "ETH/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -36,7 +36,7 @@
       "pair": "XRP/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -47,7 +47,7 @@
       "pair": "LTC/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -58,7 +58,7 @@
       "pair": "BCH/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -69,7 +69,7 @@
       "pair": "BNB/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -80,7 +80,7 @@
       "pair": "XLM/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -91,7 +91,7 @@
       "pair": "ADA/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -100,12 +100,18 @@
       "coin_id": "12",
       "exchange": "kraken",
       "pair": "TRX/USD",
-      "selected_in_300": true,
+      "selected_in_300": false,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": null
+      "off_universe_technical": {
+        "technical_status": "EMA NOT CONFIRMED",
+        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
+        "ema50": 0.3119804541,
+        "ema100": 0.319738542,
+        "ema200": 0.3215635653
+      }
     },
     {
       "coin_id": "15",
@@ -113,7 +119,7 @@
       "pair": "DASH/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -124,7 +130,7 @@
       "pair": "LINK/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -133,12 +139,18 @@
       "coin_id": "19",
       "exchange": "kraken",
       "pair": "ATOM/USD",
-      "selected_in_300": true,
+      "selected_in_300": false,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": null
+      "off_universe_technical": {
+        "technical_status": "EMA NOT CONFIRMED",
+        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
+        "ema50": 1.373610653,
+        "ema100": 1.4796134643,
+        "ema200": 1.5845564491
+      }
     },
     {
       "coin_id": "20",
@@ -146,7 +158,7 @@
       "pair": "XTZ/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -157,7 +169,7 @@
       "pair": "ZEC/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -168,7 +180,7 @@
       "pair": "DOGE/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -179,7 +191,7 @@
       "pair": "FET/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -190,7 +202,7 @@
       "pair": "STX/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -201,7 +213,7 @@
       "pair": "LUNC/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -212,7 +224,7 @@
       "pair": "FIL/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -223,7 +235,7 @@
       "pair": "RUNE/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -234,7 +246,7 @@
       "pair": "AVAX/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -245,7 +257,7 @@
       "pair": "SHIB/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -256,7 +268,7 @@
       "pair": "SOL/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -267,7 +279,7 @@
       "pair": "NEAR/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -278,7 +290,7 @@
       "pair": "INJ/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -287,12 +299,18 @@
       "coin_id": "9887",
       "exchange": "kraken",
       "pair": "JASMY/USD",
-      "selected_in_300": true,
+      "selected_in_300": false,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": null
+      "off_universe_technical": {
+        "technical_status": "EMA NOT CONFIRMED",
+        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
+        "ema50": 0.0035821528,
+        "ema100": 0.0039502147,
+        "ema200": 0.0043492095
+      }
     },
     {
       "coin_id": "11880",
@@ -300,7 +318,7 @@
       "pair": "RAY/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -311,7 +329,7 @@
       "pair": "ICP/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -320,18 +338,12 @@
       "coin_id": "13238",
       "exchange": "kraken",
       "pair": "PENDLE/USD",
-      "selected_in_300": false,
+      "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": {
-        "technical_status": "EMA NOT CONFIRMED",
-        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
-        "ema50": 1.5617491923,
-        "ema100": 1.6975871454,
-        "ema200": 1.676061618
-      }
+      "off_universe_technical": null
     },
     {
       "coin_id": "14226",
@@ -339,7 +351,7 @@
       "pair": "CVX/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -350,7 +362,7 @@
       "pair": "FLOKI/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -361,7 +373,7 @@
       "pair": "KAS/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -372,7 +384,7 @@
       "pair": "SUI/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -381,18 +393,12 @@
       "coin_id": "70741",
       "exchange": "kraken",
       "pair": "STRK/USD",
-      "selected_in_300": false,
+      "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": {
-        "technical_status": "EMA NOT CONFIRMED",
-        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
-        "ema50": 0.0378901459,
-        "ema100": 0.0395637502,
-        "ema200": 0.0393927876
-      }
+      "off_universe_technical": null
     },
     {
       "coin_id": "84657",
@@ -400,7 +406,7 @@
       "pair": "TAO/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -409,12 +415,18 @@
       "coin_id": "90376",
       "exchange": "kraken",
       "pair": "FLR/USD",
-      "selected_in_300": true,
+      "selected_in_300": false,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": null
+      "off_universe_technical": {
+        "technical_status": "EMA NOT CONFIRMED",
+        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
+        "ema50": 0.0054972301,
+        "ema100": 0.0059616412,
+        "ema200": 0.0065665329
+      }
     },
     {
       "coin_id": "110579",
@@ -422,7 +434,7 @@
       "pair": "PEPE/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -433,7 +445,7 @@
       "pair": "SEI/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -444,7 +456,7 @@
       "pair": "AERO/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -453,68 +465,74 @@
       "coin_id": "148569",
       "exchange": "kraken",
       "pair": "JTO/USD",
-      "selected_in_300": true,
+      "selected_in_300": false,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": null
+      "off_universe_technical": {
+        "technical_status": "EMA NOT CONFIRMED",
+        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
+        "ema50": 0.3184519037,
+        "ema100": 0.3869662902,
+        "ema200": 0.4248802697
+      }
     },
     {
       "coin_id": "149030",
       "exchange": "kraken",
       "pair": "SPX/USD",
-      "selected_in_300": false,
+      "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": {
-        "technical_status": "EMA NOT CONFIRMED",
-        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
-        "ema50": 0.3283219253,
-        "ema100": 0.3584566083,
-        "ema200": 0.3671170629
-      }
+      "off_universe_technical": null
     },
     {
       "coin_id": "149895",
       "exchange": "kraken",
       "pair": "ETHFI/USD",
-      "selected_in_300": true,
-      "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
-      "blocker": null,
-      "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": null
-    },
-    {
-      "coin_id": "151267",
-      "exchange": "kraken",
-      "pair": "KMNO/USD",
-      "selected_in_300": true,
-      "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
-      "blocker": null,
-      "technical_status": "EMA NOT CONFIRMED",
-      "off_universe_technical": null
-    },
-    {
-      "coin_id": "152283",
-      "exchange": "kraken",
-      "pair": "ZRO/USD",
       "selected_in_300": false,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": {
         "technical_status": "EMA NOT CONFIRMED",
         "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
-        "ema50": 1.3982694137,
-        "ema100": 1.4083785091,
-        "ema200": 1.3794933273
+        "ema50": 0.5364130917,
+        "ema100": 0.5563381193,
+        "ema200": 0.535204674
       }
+    },
+    {
+      "coin_id": "151267",
+      "exchange": "kraken",
+      "pair": "KMNO/USD",
+      "selected_in_300": false,
+      "fresh_300_bar_history": true,
+      "last_completed_candle": "2026-12-03",
+      "blocker": null,
+      "technical_status": "EMA NOT CONFIRMED",
+      "off_universe_technical": {
+        "technical_status": "EMA NOT CONFIRMED",
+        "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
+        "ema50": 0.0287423921,
+        "ema100": 0.029339273,
+        "ema200": 0.0277635562
+      }
+    },
+    {
+      "coin_id": "152283",
+      "exchange": "kraken",
+      "pair": "ZRO/USD",
+      "selected_in_300": true,
+      "fresh_300_bar_history": true,
+      "last_completed_candle": "2026-12-03",
+      "blocker": null,
+      "technical_status": "EMA NOT CONFIRMED",
+      "off_universe_technical": null
     },
     {
       "coin_id": "152389",
@@ -522,15 +540,15 @@
       "pair": "VIRTUAL/USD",
       "selected_in_300": false,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": {
         "technical_status": "EMA NOT CONFIRMED",
         "technical_reasons": "EMA ordering; EMA50 slope; Price below EMA50 support",
-        "ema50": 0.4949489158,
-        "ema100": 0.5621043669,
-        "ema200": 0.6026885092
+        "ema50": 0.4887155949,
+        "ema100": 0.5576149093,
+        "ema200": 0.5997909416
       }
     },
     {
@@ -539,7 +557,7 @@
       "pair": "PENGU/USD",
       "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA NOT CONFIRMED",
       "off_universe_technical": null
@@ -548,18 +566,12 @@
       "coin_id": "159730",
       "exchange": "kraken",
       "pair": "VVV/USD",
-      "selected_in_300": false,
+      "selected_in_300": true,
       "fresh_300_bar_history": true,
-      "last_completed_candle": "2026-12-02",
+      "last_completed_candle": "2026-12-03",
       "blocker": null,
       "technical_status": "EMA CONFIRMED",
-      "off_universe_technical": {
-        "technical_status": "EMA CONFIRMED",
-        "technical_reasons": "",
-        "ema50": 23.3389480466,
-        "ema100": 22.0517259215,
-        "ema200": 18.8012314779
-      }
+      "off_universe_technical": null
     }
   ]
 }
