@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-06",
+  "baseline": {
+    "required_dates": [
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "present_dates": [
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "missing_dates": [
+      "2026-12-02"
+    ],
+    "ready": false,
+    "ready_segments": [],
+    "blocked_segments": {
+      "Tracked universe proxy": "INSUFFICIENT BASELINE",
+      "BTC": "INSUFFICIENT BASELINE",
+      "ETH": "INSUFFICIENT BASELINE",
+      "DeFi basket": "INSUFFICIENT BASELINE",
+      "AI basket": "INSUFFICIENT BASELINE",
+      "NFT/Gaming basket": "INSUFFICIENT BASELINE",
+      "Layer 1 basket": "INSUFFICIENT BASELINE",
+      "Layer 2 basket": "INSUFFICIENT BASELINE",
+      "Memecoin basket": "INSUFFICIENT BASELINE",
+      "RWA basket": "INSUFFICIENT BASELINE",
+      "DeFi basket (vetted IDs)": "INSUFFICIENT BASELINE",
+      "AI basket (vetted IDs)": "INSUFFICIENT BASELINE",
+      "NFT/Gaming basket (vetted IDs)": "INSUFFICIENT BASELINE",
+      "Layer 1 basket (vetted IDs)": "INSUFFICIENT BASELINE",
+      "Layer 2 basket (vetted IDs)": "INSUFFICIENT BASELINE",
+      "Memecoin basket (vetted IDs)": "INSUFFICIENT BASELINE",
+      "RWA basket (vetted IDs)": "INSUFFICIENT BASELINE"
+    },
+    "note": "Do not synthesize missing snapshots from 24h rolling volumes or historical coin candles."
+  },
+  "history": {
+    "attempted": 300,
+    "complete": 212,
+    "partial": 59,
+    "insufficient": 29,
+    "complete_pct": 70.7,
+    "missing_fields": {
+      "sentiment": 43,
+      "spam": 80,
+      "contributors_active": 17,
+      "interactions": 17,
+      "posts_active": 17,
+      "social_dominance": 17,
+      "close": 10,
+      "galaxy_score": 14,
+      "volume_24h": 10
+    }
+  },
+  "next_actions": [
+    "Collect one UTC-dated snapshot daily until seven preceding dates are present.",
+    "Audit missing spam, sentiment, and social-history fields before increasing the API budget.",
+    "Validate coin IDs and reported-volume provenance before enabling automated alerts.",
+    "Do not interpret a successful workflow as a confirmed breakout."
+  ]
+}
