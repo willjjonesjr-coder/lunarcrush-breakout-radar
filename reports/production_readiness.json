@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "baseline": {
     "required_dates": [
-      "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "present_dates": [
-      "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "missing_dates": [],
     "ready": true,
@@ -46,20 +46,22 @@
   },
   "history": {
     "attempted": 300,
-    "complete": 221,
-    "partial": 37,
-    "insufficient": 42,
-    "complete_pct": 73.7,
+    "complete": 224,
+    "partial": 44,
+    "insufficient": 32,
+    "complete_pct": 74.7,
     "missing_fields": {
-      "spam": 70,
-      "sentiment": 51,
-      "contributors_active": 16,
+      "sentiment": 46,
+      "spam": 66,
+      "close": 11,
+      "contributors_active": 18,
       "galaxy_score": 11,
-      "interactions": 16,
-      "posts_active": 16,
-      "social_dominance": 15,
-      "close": 9,
-      "volume_24h": 10
+      "interactions": 18,
+      "posts_active": 18,
+      "social_dominance": 16,
+      "volume_24h": 11,
+      "usable_history": 1,
+      "history_unavailable": 1
     }
   },
   "next_actions": [
