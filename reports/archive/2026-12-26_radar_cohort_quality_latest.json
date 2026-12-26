@@ -1,0 +1,1158 @@
+{
+  "as_of_utc": "2026-12-26",
+  "status": "AVAILABLE",
+  "prior_path": "reports/archive/breakout_radar_2026-12-25.csv",
+  "before_count": 300,
+  "after_count": 300,
+  "overlap": 194,
+  "exited": 106,
+  "entered": 106,
+  "turnover_pct_of_current": 35.33,
+  "prior_status_counts": {
+    "PARTIAL HISTORY": 55,
+    "COMPLETE": 203,
+    "INSUFFICIENT DATA": 42
+  },
+  "current_status_counts": {
+    "PARTIAL HISTORY": 61,
+    "COMPLETE": 198,
+    "INSUFFICIENT DATA": 41
+  },
+  "exited_status_counts": {
+    "COMPLETE": 58,
+    "INSUFFICIENT DATA": 23,
+    "PARTIAL HISTORY": 25
+  },
+  "entered_status_counts": {
+    "COMPLETE": 52,
+    "INSUFFICIENT DATA": 26,
+    "PARTIAL HISTORY": 28
+  },
+  "shared_prior_status_counts": {
+    "COMPLETE": 145,
+    "INSUFFICIENT DATA": 19,
+    "PARTIAL HISTORY": 30
+  },
+  "shared_current_status_counts": {
+    "COMPLETE": 146,
+    "INSUFFICIENT DATA": 15,
+    "PARTIAL HISTORY": 33
+  },
+  "same_asset_status_changes": [
+    {
+      "coin_id": "31",
+      "symbol": "BAT",
+      "prior_status": "PARTIAL HISTORY",
+      "current_status": "INSUFFICIENT DATA",
+      "prior_missing_fields": "{\"spam\": 1}",
+      "current_missing_fields": "{\"spam\": 1}"
+    },
+    {
+      "coin_id": "160024",
+      "symbol": "TST",
+      "prior_status": "INSUFFICIENT DATA",
+      "current_status": "COMPLETE",
+      "prior_missing_fields": "{\"sentiment\": 3, \"spam\": 4}",
+      "current_missing_fields": "{}"
+    },
+    {
+      "coin_id": "161112",
+      "symbol": "ONYC",
+      "prior_status": "INSUFFICIENT DATA",
+      "current_status": "PARTIAL HISTORY",
+      "prior_missing_fields": "{\"contributors_active\": 2, \"interactions\": 2, \"posts_active\": 2, \"sentiment\": 2, \"spam\": 4}",
+      "current_missing_fields": "{\"spam\": 1}"
+    },
+    {
+      "coin_id": "164265",
+      "symbol": "MET",
+      "prior_status": "INSUFFICIENT DATA",
+      "current_status": "PARTIAL HISTORY",
+      "prior_missing_fields": "{\"contributors_active\": 21, \"galaxy_score\": 21, \"interactions\": 21, \"posts_active\": 21, \"sentiment\": 21, \"social_dominance\": 21, \"spam\": 21}",
+      "current_missing_fields": "{\"galaxy_score\": 20}"
+    },
+    {
+      "coin_id": "164294",
+      "symbol": "BIRB",
+      "prior_status": "INSUFFICIENT DATA",
+      "current_status": "PARTIAL HISTORY",
+      "prior_missing_fields": "{\"close\": 8, \"galaxy_score\": 23, \"volume_24h\": 8}",
+      "current_missing_fields": "{\"close\": 7, \"galaxy_score\": 22, \"volume_24h\": 7}"
+    },
+    {
+      "coin_id": "164296",
+      "symbol": "EDGE",
+      "prior_status": "INSUFFICIENT DATA",
+      "current_status": "PARTIAL HISTORY",
+      "prior_missing_fields": "{\"galaxy_score\": 23, \"spam\": 4}",
+      "current_missing_fields": "{\"galaxy_score\": 22, \"spam\": 3}"
+    }
+  ],
+  "same_asset_complete_to_incomplete": 0,
+  "same_asset_incomplete_to_complete": 1,
+  "new_assets": [
+    {
+      "coin_id": "17",
+      "symbol": "IOTA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "19",
+      "symbol": "ATOM",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "48",
+      "symbol": "WAVES",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "53",
+      "symbol": "DGB",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "89",
+      "symbol": "ELF",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "140",
+      "symbol": "SNX",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "169",
+      "symbol": "FET",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "194",
+      "symbol": "CVC",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "431",
+      "symbol": "TRAC",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "681",
+      "symbol": "FTT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "2112",
+      "symbol": "BDX",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "2151",
+      "symbol": "BAND",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "2209",
+      "symbol": "LCX",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "3049",
+      "symbol": "SUN",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "3157",
+      "symbol": "DODO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "3403",
+      "symbol": "WEMIX",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "3660",
+      "symbol": "API3",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "7665",
+      "symbol": "FRAX",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "7781",
+      "symbol": "STETH",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "9887",
+      "symbol": "JASMY",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "12407",
+      "symbol": "CSPR",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "12529",
+      "symbol": "AIOZ",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "12811",
+      "symbol": "COP2",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "13081",
+      "symbol": "ELON",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "13231",
+      "symbol": "USELESS",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "14234",
+      "symbol": "METIS",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "16445",
+      "symbol": "AM",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "18539",
+      "symbol": "AGLD",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "19286",
+      "symbol": "DMTR",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "20744",
+      "symbol": "LOAN",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "21641",
+      "symbol": "DESU",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "29973",
+      "symbol": "IMX",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "50510",
+      "symbol": "TLM",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "51325",
+      "symbol": "SAGA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "52433",
+      "symbol": "MBX",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "64391",
+      "symbol": "SUPER",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "66875",
+      "symbol": "OGY",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "70319",
+      "symbol": "SKY",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "72602",
+      "symbol": "ETHW",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "73852",
+      "symbol": "METAL",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "74520",
+      "symbol": "DEOD",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "101031",
+      "symbol": "CORE",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "106456",
+      "symbol": "PRIME",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "111755",
+      "symbol": "MEME",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "140574",
+      "symbol": "HOME",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "145271",
+      "symbol": "SEI",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "147746",
+      "symbol": "AVA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "149164",
+      "symbol": "TOKEN",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "149335",
+      "symbol": "MANTA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "149340",
+      "symbol": "XAI",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "150959",
+      "symbol": "LOBO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "151379",
+      "symbol": "NOT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "152186",
+      "symbol": "BB",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "157404",
+      "symbol": "HMSTR",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "157443",
+      "symbol": "BIT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "157602",
+      "symbol": "MOCA",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "157931",
+      "symbol": "EIGEN",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "158191",
+      "symbol": "BELLS",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "159090",
+      "symbol": "ME",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "159239",
+      "symbol": "BLESS",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "159751",
+      "symbol": "JELLYJELLY",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "160400",
+      "symbol": "KERNEL",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "160419",
+      "symbol": "FUZZY",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "160700",
+      "symbol": "NOICE",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "160800",
+      "symbol": "SOSO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "160855",
+      "symbol": "RESOLV",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "160864",
+      "symbol": "SN13",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "161079",
+      "symbol": "IDOL",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "161297",
+      "symbol": "MGO",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "161580",
+      "symbol": "LINEA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "161640",
+      "symbol": "0G",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "161643",
+      "symbol": "ZKC",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "161645",
+      "symbol": "BARD",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "161703",
+      "symbol": "FF",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "161783",
+      "symbol": "ZBT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "161879",
+      "symbol": "FOLKS",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "161944",
+      "symbol": "REPPO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "162053",
+      "symbol": "CYS",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "162308",
+      "symbol": "ZAMA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "162540",
+      "symbol": "TSUKI",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "162556",
+      "symbol": "ARIA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "162728",
+      "symbol": "USDGO",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "162742",
+      "symbol": "MEGA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "162786",
+      "symbol": "SURPLUS",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163063",
+      "symbol": "TENDIES",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163082",
+      "symbol": "STONKBROKER",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163233",
+      "symbol": "BASECAT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163287",
+      "symbol": "MICRODUCK",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163648",
+      "symbol": "CLAUDIA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163742",
+      "symbol": "GROVE",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "163872",
+      "symbol": "SHOPINX",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164064",
+      "symbol": "PREDICT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164075",
+      "symbol": "SKYNET",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164081",
+      "symbol": "SOQ",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164184",
+      "symbol": "DNA",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164188",
+      "symbol": "FLOCK",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164201",
+      "symbol": "BLUAI",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164270",
+      "symbol": "EDEN",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164292",
+      "symbol": "AT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164293",
+      "symbol": "BASED",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164328",
+      "symbol": "RATTLE",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164329",
+      "symbol": "LAMPORT",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164406",
+      "symbol": "PARICHKA",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164409",
+      "symbol": "ZOGE",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164410",
+      "symbol": "ZECT",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164411",
+      "symbol": "JELLYT",
+      "data_status": "INSUFFICIENT DATA"
+    }
+  ],
+  "exited_assets": [
+    {
+      "coin_id": "2",
+      "symbol": "ETH",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "9",
+      "symbol": "BSV",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "11",
+      "symbol": "ADA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "15",
+      "symbol": "DASH",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "16",
+      "symbol": "NEO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "21",
+      "symbol": "ETC",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "25",
+      "symbol": "CRO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "32",
+      "symbol": "VET",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "71",
+      "symbol": "ZIL",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "77",
+      "symbol": "STEEM",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "152",
+      "symbol": "ONE",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "166",
+      "symbol": "TEL",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "351",
+      "symbol": "NMR",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "1251",
+      "symbol": "HNT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "1813",
+      "symbol": "FIL",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "1912",
+      "symbol": "LPT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "2147",
+      "symbol": "ZANO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "2242",
+      "symbol": "YFI",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "2263",
+      "symbol": "HUNT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "2368",
+      "symbol": "TRB",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "2687",
+      "symbol": "XPR",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "2770",
+      "symbol": "CELO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "2996",
+      "symbol": "MX",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "3555",
+      "symbol": "FLOW",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "12687",
+      "symbol": "MINA",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "12901",
+      "symbol": "BABYDOGE",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "16332",
+      "symbol": "MASK",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "17185",
+      "symbol": "BGB",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "46356",
+      "symbol": "ONDO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "50796",
+      "symbol": "BERA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "51089",
+      "symbol": "XCN",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "51211",
+      "symbol": "CTC",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "53823",
+      "symbol": "YGG",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "65869",
+      "symbol": "NST",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "72564",
+      "symbol": "ZETA",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "72737",
+      "symbol": "GEOD",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "74232",
+      "symbol": "MPLX",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "76814",
+      "symbol": "IQ",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "99316",
+      "symbol": "THE",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "109767",
+      "symbol": "CGPT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "112525",
+      "symbol": "BRETT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "112798",
+      "symbol": "TURBO",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "114765",
+      "symbol": "SNEK",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "140966",
+      "symbol": "POPCAT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "148744",
+      "symbol": "PEPECOIN",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "148757",
+      "symbol": "PROS",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "149175",
+      "symbol": "TOSHI",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "149337",
+      "symbol": "WIF",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "149400",
+      "symbol": "BOME",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "149709",
+      "symbol": "MEW",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "150293",
+      "symbol": "W",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "150564",
+      "symbol": "SHFL",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "152264",
+      "symbol": "ATH",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "157295",
+      "symbol": "ZK",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "158010",
+      "symbol": "PEPPER",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "158290",
+      "symbol": "KOMA",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "158813",
+      "symbol": "CLANKER",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "159253",
+      "symbol": "BERT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "159528",
+      "symbol": "BNKR",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "159635",
+      "symbol": "DRV",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "160764",
+      "symbol": "ANTS",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "160777",
+      "symbol": "INIT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "160938",
+      "symbol": "SPK",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "161292",
+      "symbol": "ZORA",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "161519",
+      "symbol": "SOMI",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "161592",
+      "symbol": "UB",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "161603",
+      "symbol": "XDOG",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "161677",
+      "symbol": "XPL",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "161852",
+      "symbol": "STAR",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "162050",
+      "symbol": "RAVE",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "162205",
+      "symbol": "ZREAL",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "162467",
+      "symbol": "FOGO",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "162769",
+      "symbol": "ZEST",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "162872",
+      "symbol": "AZL",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "163036",
+      "symbol": "PUNCH",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163275",
+      "symbol": "BATON",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "163323",
+      "symbol": "ZCAT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163496",
+      "symbol": "GNOT",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163530",
+      "symbol": "MANTRA",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "163611",
+      "symbol": "US",
+      "data_status": "COMPLETE"
+    },
+    {
+      "coin_id": "163837",
+      "symbol": "RITUAL",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164055",
+      "symbol": "CLAWDE",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164058",
+      "symbol": "BONER",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164163",
+      "symbol": "U",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164178",
+      "symbol": "Q",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164182",
+      "symbol": "POD",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164191",
+      "symbol": "ORBIO",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164193",
+      "symbol": "DOS",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164198",
+      "symbol": "AXIS",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164254",
+      "symbol": "ADI",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164257",
+      "symbol": "O",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164268",
+      "symbol": "CT",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164271",
+      "symbol": "MARSCOIN",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164276",
+      "symbol": "ORE",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164285",
+      "symbol": "XTEN",
+      "data_status": "PARTIAL HISTORY"
+    },
+    {
+      "coin_id": "164300",
+      "symbol": "MMT",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164301",
+      "symbol": "NEET",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164305",
+      "symbol": "SI",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164306",
+      "symbol": "SLX",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164308",
+      "symbol": "TRUST",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164310",
+      "symbol": "WOJAK",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164322",
+      "symbol": "UP",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164381",
+      "symbol": "STRN",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164388",
+      "symbol": "USDU",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164389",
+      "symbol": "QUADRA",
+      "data_status": "INSUFFICIENT DATA"
+    },
+    {
+      "coin_id": "164401",
+      "symbol": "LADDER",
+      "data_status": "INSUFFICIENT DATA"
+    }
+  ],
+  "note": "A change in cohort composition is not evidence of corrupted histories. Missing provider fields remain genuine coverage constraints."
+}
