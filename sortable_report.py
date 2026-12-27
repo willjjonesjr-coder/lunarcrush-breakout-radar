@@ -30,6 +30,15 @@ LABELS = {
  'confirmation_label':'Breakout confirmation',
  'confirmation_blockers':'Confirmation cautions',
  'technical_status':'EMA technical status',
+ 'directional_side':'EMA research direction', 'directional_stage':'EMA research stage',
+ 'directional_priority':'EMA research priority (experimental)', 'directional_rank':'Within-direction research rank',
+ 'directional_alignment':'Full EMA alignment', 'directional_ema_status':'Directional EMA data status',
+ 'directional_cluster_width_pct':'EMA cluster width (% of price)',
+ 'directional_center_distance_pct':'Price distance from EMA center (%)',
+ 'directional_width_change_7d_pp':'EMA width change: 7 days (pp)',
+ 'directional_cross':'Recent observed crossover', 'directional_cross_age_days':'Crossover age (days)',
+ 'directional_support':'Directional corroboration', 'directional_conflict':'Directional contradictions',
+ 'directional_cautions':'Directional research cautions', 'directional_review':'Directional review status',
  'provisional_status':'Provisional identity/history status',
  'provisional_technical_status':'Provisional EMA research (unverified)',
  'provisional_review_flags':'Provisional review cautions',
@@ -59,9 +68,11 @@ PERCENT = {'market_regime_coverage','volume_daily_accel','engagement_daily_accel
  'fundamentals_circulating_to_total'}
 TEXT = {'market_cap_label','liquidity_label','price_extension_label','history_selection','finalist_label','market_regime_classification','market_regime_status','symbol','name','stage','fundamentals_status','fundamentals_confidence',
         'daily_spike_flag','data_status','asset_type','liquidity_tier','confirmation_label','confirmation_blockers','technical_status','technical_reasons','undervaluation_classification','undervaluation_confidence','undervaluation_price_context','undervaluation_sector','undervaluation_reasons'}
+TEXT.update({'directional_side','directional_stage','directional_alignment','directional_ema_status',
+             'directional_cross','directional_support','directional_conflict','directional_cautions','directional_review'})
 TEXT.update({'provisional_status', 'provisional_technical_status', 'provisional_review_flags',
              'provisional_reason', 'provisional_exchange_pair'})
-DEFAULT = ['symbol','name','breakout_score','undervaluation_score','undervaluation_classification','confirmation_label','technical_status','provisional_technical_status','liquidity_adjusted_score','liquidity_tier','volume_daily_accel','engagement_daily_accel',
+DEFAULT = ['symbol','name','directional_side','directional_stage','directional_priority','breakout_score','undervaluation_score','undervaluation_classification','confirmation_label','technical_status','provisional_technical_status','liquidity_adjusted_score','liquidity_tier','volume_daily_accel','engagement_daily_accel',
            'volume_accel','engagement_accel','price_change_7d','market_cap_label','liquidity_label','data_status','fundamentals_status']
 
 
@@ -101,7 +112,7 @@ def payload(reports):
     lookup = {str(r.get('id')):r for r in finalists}
     # Only finalists actually have the separately fetched fundamental assessment.
     candidates = [{**r, **{k:v for k,v in lookup.get(str(r.get('id')),{}).items()
-                            if k.startswith('fundamentals_')}} for r in candidates]
+                            if k.startswith(('fundamentals_', 'directional_'))}} for r in candidates]
     groups = {('Analyzed candidates' if any('finalist_label' in r for r in finalists) else 'Finalists'):finalists}
     if (reports/'radar_candidates.json').exists():groups['All candidates']=candidates
     if (reports/'separated_assets.json').exists():groups['Separated assets']=read_rows(reports/'separated_assets.json')
@@ -150,4 +161,5 @@ def main():
 
 
 if __name__=='__main__':main()
+
 
