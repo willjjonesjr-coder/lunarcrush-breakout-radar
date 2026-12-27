@@ -1,0 +1,38 @@
+name: Directional EMA convergence backtest
+
+on:
+  pull_request:
+    paths:
+      - directional_ema.py
+      - config/directional_ema.json
+      - tools/backtest_directional_ema.py
+      - tests/test_directional_ema.py
+      - .github/workflows/directional-ema-backtest.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  convergence-backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Test directional scoring and safeguards
+        run: python -m unittest discover -s tests -p test_directional_ema.py -v
+      - name: Backtest the committed verified price archives
+        shell: bash
+        run: |
+          CUTOFF=$(python -c 'import json; print(json.load(open("reports/ema_refresh_latest.json"))["required_completed_day"])')
+          python tools/backtest_directional_ema.py --cutoff "$CUTOFF" --output directional_ema_backtest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: directional-ema-backtest
+          path: directional_ema_backtest.json
+          retention-days: 30
