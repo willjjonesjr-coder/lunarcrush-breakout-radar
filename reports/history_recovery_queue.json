@@ -1,88 +1,33 @@
 {
-  "total_incomplete": 105,
+  "total_incomplete": 114,
   "suggested_review_limit": 50,
   "review_first": [
     {
-      "id": "164297",
-      "symbol": "GEN",
-      "name": "GenLayer",
-      "snapshot_score": 91.974,
-      "gap_count": 57,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 18,
-        "galaxy_score": 21,
-        "volume_24h": 18
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "73329",
-      "symbol": "WBT",
-      "name": "WhiteBIT Coin",
-      "snapshot_score": 91.72,
-      "gap_count": 17,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
       "id": "164298",
       "symbol": "HOME",
       "name": "Defi App",
-      "snapshot_score": 91.681,
-      "gap_count": 37,
+      "snapshot_score": 91.552,
+      "gap_count": 34,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "close": 6,
-        "galaxy_score": 21,
+        "close": 5,
+        "galaxy_score": 20,
         "spam": 4,
-        "volume_24h": 6
+        "volume_24h": 5
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164177",
-      "symbol": "KITE",
-      "name": "Kite AI",
-      "snapshot_score": 90.769,
-      "gap_count": 44,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161698",
-      "symbol": "2Z",
-      "name": "DoubleZero",
-      "snapshot_score": 90.568,
-      "gap_count": 2,
+      "id": "147747",
+      "symbol": "BIGTIME",
+      "name": "Big Time",
+      "snapshot_score": 90.743,
+      "gap_count": 6,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "149390",
-      "symbol": "PIXEL",
-      "name": "Pixels",
-      "snapshot_score": 90.245,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
+        "sentiment": 2,
+        "spam": 4
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
@@ -91,7 +36,7 @@
       "id": "3006",
       "symbol": "BEL",
       "name": "Bella Protocol",
-      "snapshot_score": 90.05,
+      "snapshot_score": 90.716,
       "gap_count": 6,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -102,108 +47,116 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "17211",
-      "symbol": "ALICE",
-      "name": "My Neighbor Alice",
-      "snapshot_score": 89.979,
-      "gap_count": 1,
+      "id": "149390",
+      "symbol": "PIXEL",
+      "name": "Pixels",
+      "snapshot_score": 90.436,
+      "gap_count": 2,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "sentiment": 1
+        "spam": 2
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "2032",
-      "symbol": "WIN",
-      "name": "WINkLink",
-      "snapshot_score": 89.919,
-      "gap_count": 8,
+      "id": "164162",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "snapshot_score": 90.232,
+      "gap_count": 40,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "close": 4,
-        "volume_24h": 4
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164292",
-      "symbol": "AT",
-      "name": "APRO",
-      "snapshot_score": 89.689,
-      "gap_count": 28,
+      "id": "163269",
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "snapshot_score": 90.091,
+      "gap_count": 5,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "galaxy_score": 21,
         "sentiment": 2,
-        "spam": 5
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161388",
-      "symbol": "MBG",
-      "name": "MultiBank Group",
-      "snapshot_score": 89.535,
-      "gap_count": 3,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
         "spam": 3
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164268",
-      "symbol": "CT",
-      "name": "Concrete",
-      "snapshot_score": 89.376,
-      "gap_count": 30,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 5,
-        "galaxy_score": 20,
-        "volume_24h": 5
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160862",
-      "symbol": "SN51",
-      "name": "Celium",
-      "snapshot_score": 89.261,
-      "gap_count": 5,
+      "id": "70932",
+      "symbol": "PROM",
+      "name": "Prom",
+      "snapshot_score": 89.631,
+      "gap_count": 4,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "spam": 5
+        "sentiment": 2,
+        "spam": 2
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164201",
-      "symbol": "BLUAI",
-      "name": "Bluwhale",
-      "snapshot_score": 89.113,
-      "gap_count": 44,
+      "id": "160764",
+      "symbol": "ANTS",
+      "name": "AntSeed",
+      "snapshot_score": 89.179,
+      "gap_count": 24,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164064",
+      "symbol": "PREDICT",
+      "name": "Predict.fun",
+      "snapshot_score": 89.157,
+      "gap_count": 39,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
         "close": 13,
-        "galaxy_score": 18,
+        "galaxy_score": 13,
         "volume_24h": 13
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164281",
-      "symbol": "STONK",
-      "name": "STONK",
-      "snapshot_score": 89.046,
+      "id": "164419",
+      "symbol": "HEDWIG",
+      "name": "Baby Hedwig",
+      "snapshot_score": 89.137,
+      "gap_count": 257,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 29,
+        "contributors_active": 28,
+        "galaxy_score": 29,
+        "interactions": 28,
+        "posts_active": 28,
+        "sentiment": 29,
+        "social_dominance": 28,
+        "spam": 29,
+        "volume_24h": 29
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164297",
+      "symbol": "GEN",
+      "name": "GenLayer",
+      "snapshot_score": 89.123,
       "gap_count": 54,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
@@ -215,487 +168,29 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164167",
-      "symbol": "PI",
-      "name": "Pi Network",
-      "snapshot_score": 89.026,
-      "gap_count": 43,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160830",
-      "symbol": "AIOT",
-      "name": "OKZOO",
-      "snapshot_score": 88.853,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164322",
-      "symbol": "UP",
-      "name": "Superform",
-      "snapshot_score": 88.845,
-      "gap_count": 55,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 17,
-        "galaxy_score": 21,
-        "volume_24h": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "148757",
-      "symbol": "PROS",
-      "name": "Pharos",
-      "snapshot_score": 88.594,
-      "gap_count": 33,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 16,
-        "spam": 1,
-        "volume_24h": 16
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "67570",
-      "symbol": "EUL",
-      "name": "Euler",
-      "snapshot_score": 88.56,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "53844",
-      "symbol": "ZIG",
-      "name": "ZIG Finance",
-      "snapshot_score": 88.356,
-      "gap_count": 10,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 2,
-        "interactions": 2,
-        "posts_active": 2,
-        "sentiment": 2,
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "149524",
-      "symbol": "ANIME",
-      "name": "ANIME",
-      "snapshot_score": 88.186,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "162467",
-      "symbol": "FOGO",
-      "name": "Fogo",
-      "snapshot_score": 88.053,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "2263",
-      "symbol": "HUNT",
-      "name": "HUNT Token",
-      "snapshot_score": 87.715,
-      "gap_count": 3,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "35",
-      "symbol": "DCR",
-      "name": "Decred",
-      "snapshot_score": 87.705,
-      "gap_count": 31,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 6,
-        "interactions": 6,
-        "posts_active": 6,
-        "sentiment": 6,
-        "spam": 7
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "52433",
-      "symbol": "MBX",
-      "name": "Marblex",
-      "snapshot_score": 87.682,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 5
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "17185",
-      "symbol": "BGB",
-      "name": "Bitget Token",
-      "snapshot_score": 87.573,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164296",
-      "symbol": "EDGE",
-      "name": "Definitive",
-      "snapshot_score": 87.524,
-      "gap_count": 24,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 21,
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164168",
-      "symbol": "PEARL",
-      "name": "Pearl (PEARL)",
-      "snapshot_score": 87.506,
-      "gap_count": 43,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "163837",
-      "symbol": "RITUAL",
-      "name": "Ritual",
-      "snapshot_score": 87.461,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "445",
-      "symbol": "AVA",
-      "name": "Travala.com",
-      "snapshot_score": 87.45,
-      "gap_count": 22,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 21,
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160764",
-      "symbol": "ANTS",
-      "name": "AntSeed",
-      "snapshot_score": 87.391,
-      "gap_count": 26,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
       "id": "164300",
       "symbol": "MMT",
       "name": "Momentum",
-      "snapshot_score": 87.35,
-      "gap_count": 21,
+      "snapshot_score": 89.046,
+      "gap_count": 20,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "galaxy_score": 21
+        "galaxy_score": 20
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164306",
-      "symbol": "SLX",
-      "name": "Solstice",
-      "snapshot_score": 87.198,
-      "gap_count": 34,
+      "id": "164167",
+      "symbol": "PI",
+      "name": "Pi Network",
+      "snapshot_score": 89.041,
+      "gap_count": 40,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "close": 6,
-        "galaxy_score": 21,
-        "spam": 1,
-        "volume_24h": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161603",
-      "symbol": "XDOG",
-      "name": "XDOG",
-      "snapshot_score": 87.14,
-      "gap_count": 24,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 7,
-        "spam": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "163269",
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "snapshot_score": 87.124,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 2,
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "157931",
-      "symbol": "EIGEN",
-      "name": "EigenCloud",
-      "snapshot_score": 86.971,
-      "gap_count": 10,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 2,
-        "interactions": 2,
-        "posts_active": 2,
-        "sentiment": 2,
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164394",
-      "symbol": "PILLY",
-      "name": "Pilly",
-      "snapshot_score": 86.955,
-      "gap_count": 144,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 24,
-        "contributors_active": 7,
-        "galaxy_score": 25,
-        "interactions": 7,
-        "posts_active": 7,
-        "sentiment": 22,
-        "social_dominance": 7,
-        "spam": 21,
-        "volume_24h": 24
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "163590",
-      "symbol": "SOFID",
-      "name": "SoFiUSD",
-      "snapshot_score": 86.916,
-      "gap_count": 6,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "159188",
-      "symbol": "1SOL",
-      "name": "1dollarsol",
-      "snapshot_score": 86.716,
-      "gap_count": 21,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 21
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "157602",
-      "symbol": "MOCA",
-      "name": "Moca Network",
-      "snapshot_score": 86.697,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 2,
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "157404",
-      "symbol": "HMSTR",
-      "name": "Baby Hamster Kombat",
-      "snapshot_score": 86.664,
-      "gap_count": 3,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "16508",
-      "symbol": "XEC",
-      "name": "eCash",
-      "snapshot_score": 86.503,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161992",
-      "symbol": "RLS",
-      "name": "Rayls",
-      "snapshot_score": 86.462,
-      "gap_count": 13,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164316",
-      "symbol": "HANA",
-      "name": "Hana Network",
-      "snapshot_score": 86.418,
-      "gap_count": 62,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 17,
-        "galaxy_score": 21,
-        "spam": 7,
-        "volume_24h": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "140077",
-      "symbol": "BROCCOLI",
-      "name": "Broccoli",
-      "snapshot_score": 86.402,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "162725",
-      "symbol": "YLDS",
-      "name": "YLDS",
-      "snapshot_score": 86.092,
-      "gap_count": 19,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 19
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164060",
-      "symbol": "ETCHY",
-      "name": "Etchy",
-      "snapshot_score": 85.999,
-      "gap_count": 36,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 11,
-        "galaxy_score": 13,
-        "spam": 1,
-        "volume_24h": 11
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "3672",
-      "symbol": "SKL",
-      "name": "SKALE",
-      "snapshot_score": 85.995,
-      "gap_count": 16,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 8,
-        "spam": 8
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
@@ -704,156 +199,13 @@
       "id": "164198",
       "symbol": "AXIS",
       "name": "Axis Robotics",
-      "snapshot_score": 85.978,
-      "gap_count": 44,
+      "snapshot_score": 88.745,
+      "gap_count": 41,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    }
-  ],
-  "all_incomplete": [
-    {
-      "id": "164297",
-      "symbol": "GEN",
-      "name": "GenLayer",
-      "snapshot_score": 91.974,
-      "gap_count": 57,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 18,
-        "galaxy_score": 21,
-        "volume_24h": 18
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "73329",
-      "symbol": "WBT",
-      "name": "WhiteBIT Coin",
-      "snapshot_score": 91.72,
-      "gap_count": 17,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164298",
-      "symbol": "HOME",
-      "name": "Defi App",
-      "snapshot_score": 91.681,
-      "gap_count": 37,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 6,
-        "galaxy_score": 21,
-        "spam": 4,
-        "volume_24h": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164177",
-      "symbol": "KITE",
-      "name": "Kite AI",
-      "snapshot_score": 90.769,
-      "gap_count": 44,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161698",
-      "symbol": "2Z",
-      "name": "DoubleZero",
-      "snapshot_score": 90.568,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "149390",
-      "symbol": "PIXEL",
-      "name": "Pixels",
-      "snapshot_score": 90.245,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "3006",
-      "symbol": "BEL",
-      "name": "Bella Protocol",
-      "snapshot_score": 90.05,
-      "gap_count": 6,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 1,
-        "spam": 5
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "17211",
-      "symbol": "ALICE",
-      "name": "My Neighbor Alice",
-      "snapshot_score": 89.979,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "2032",
-      "symbol": "WIN",
-      "name": "WINkLink",
-      "snapshot_score": 89.919,
-      "gap_count": 8,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 4,
-        "volume_24h": 4
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164292",
-      "symbol": "AT",
-      "name": "APRO",
-      "snapshot_score": 89.689,
-      "gap_count": 28,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 21,
-        "sentiment": 2,
-        "spam": 5
+        "close": 12,
+        "galaxy_score": 17,
+        "volume_24h": 12
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
@@ -862,136 +214,7 @@
       "id": "161388",
       "symbol": "MBG",
       "name": "MultiBank Group",
-      "snapshot_score": 89.535,
-      "gap_count": 3,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164268",
-      "symbol": "CT",
-      "name": "Concrete",
-      "snapshot_score": 89.376,
-      "gap_count": 30,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 5,
-        "galaxy_score": 20,
-        "volume_24h": 5
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160862",
-      "symbol": "SN51",
-      "name": "Celium",
-      "snapshot_score": 89.261,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 5
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164201",
-      "symbol": "BLUAI",
-      "name": "Bluwhale",
-      "snapshot_score": 89.113,
-      "gap_count": 44,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164281",
-      "symbol": "STONK",
-      "name": "STONK",
-      "snapshot_score": 89.046,
-      "gap_count": 54,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 17,
-        "galaxy_score": 20,
-        "volume_24h": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164167",
-      "symbol": "PI",
-      "name": "Pi Network",
-      "snapshot_score": 89.026,
-      "gap_count": 43,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160830",
-      "symbol": "AIOT",
-      "name": "OKZOO",
-      "snapshot_score": 88.853,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164322",
-      "symbol": "UP",
-      "name": "Superform",
-      "snapshot_score": 88.845,
-      "gap_count": 55,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 17,
-        "galaxy_score": 21,
-        "volume_24h": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "148757",
-      "symbol": "PROS",
-      "name": "Pharos",
-      "snapshot_score": 88.594,
-      "gap_count": 33,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 16,
-        "spam": 1,
-        "volume_24h": 16
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "67570",
-      "symbol": "EUL",
-      "name": "Euler",
-      "snapshot_score": 88.56,
+      "snapshot_score": 88.727,
       "gap_count": 2,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -1001,10 +224,136 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
+      "id": "445",
+      "symbol": "AVA",
+      "name": "Travala.com",
+      "snapshot_score": 88.706,
+      "gap_count": 21,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 20,
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "160830",
+      "symbol": "AIOT",
+      "name": "OKZOO",
+      "snapshot_score": 88.659,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "160862",
+      "symbol": "SN51",
+      "name": "Celium",
+      "snapshot_score": 88.473,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164281",
+      "symbol": "STONK",
+      "name": "STONK",
+      "snapshot_score": 88.256,
+      "gap_count": 51,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 16,
+        "galaxy_score": 19,
+        "volume_24h": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164201",
+      "symbol": "BLUAI",
+      "name": "Bluwhale",
+      "snapshot_score": 88.052,
+      "gap_count": 41,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 17,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "148757",
+      "symbol": "PROS",
+      "name": "Pharos",
+      "snapshot_score": 88.037,
+      "gap_count": 31,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 15,
+        "spam": 1,
+        "volume_24h": 15
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164271",
+      "symbol": "MARSCOIN",
+      "name": "MarsCoin",
+      "snapshot_score": 88.005,
+      "gap_count": 19,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 19
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164265",
+      "symbol": "MET",
+      "name": "Meteora",
+      "snapshot_score": 87.873,
+      "gap_count": 18,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 18
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164058",
+      "symbol": "BONER",
+      "name": "Boner Coin",
+      "snapshot_score": 87.8,
+      "gap_count": 21,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 5,
+        "galaxy_score": 11,
+        "volume_24h": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
       "id": "53844",
       "symbol": "ZIG",
       "name": "ZIG Finance",
-      "snapshot_score": 88.356,
+      "snapshot_score": 87.638,
       "gap_count": 10,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -1018,78 +367,24 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "149524",
-      "symbol": "ANIME",
-      "name": "ANIME",
-      "snapshot_score": 88.186,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
+      "id": "164177",
+      "symbol": "KITE",
+      "name": "Kite AI",
+      "snapshot_score": 87.62,
+      "gap_count": 41,
+      "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "spam": 1
+        "close": 12,
+        "galaxy_score": 17,
+        "volume_24h": 12
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "162467",
-      "symbol": "FOGO",
-      "name": "Fogo",
-      "snapshot_score": 88.053,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "2263",
-      "symbol": "HUNT",
-      "name": "HUNT Token",
-      "snapshot_score": 87.715,
-      "gap_count": 3,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "35",
-      "symbol": "DCR",
-      "name": "Decred",
-      "snapshot_score": 87.705,
-      "gap_count": 31,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 6,
-        "interactions": 6,
-        "posts_active": 6,
-        "sentiment": 6,
-        "spam": 7
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "52433",
-      "symbol": "MBX",
-      "name": "Marblex",
-      "snapshot_score": 87.682,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 5
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "17185",
-      "symbol": "BGB",
-      "name": "Bitget Token",
+      "id": "162728",
+      "symbol": "USDGO",
+      "name": "USDGO",
       "snapshot_score": 87.573,
       "gap_count": 2,
       "reason": "MISSING PROVIDER FIELDS",
@@ -1100,415 +395,10 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164296",
-      "symbol": "EDGE",
-      "name": "Definitive",
-      "snapshot_score": 87.524,
-      "gap_count": 24,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 21,
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164168",
-      "symbol": "PEARL",
-      "name": "Pearl (PEARL)",
-      "snapshot_score": 87.506,
-      "gap_count": 43,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "163837",
-      "symbol": "RITUAL",
-      "name": "Ritual",
-      "snapshot_score": 87.461,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "445",
-      "symbol": "AVA",
-      "name": "Travala.com",
-      "snapshot_score": 87.45,
-      "gap_count": 22,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 21,
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160764",
-      "symbol": "ANTS",
-      "name": "AntSeed",
-      "snapshot_score": 87.391,
-      "gap_count": 26,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164300",
-      "symbol": "MMT",
-      "name": "Momentum",
-      "snapshot_score": 87.35,
-      "gap_count": 21,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 21
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164306",
-      "symbol": "SLX",
-      "name": "Solstice",
-      "snapshot_score": 87.198,
-      "gap_count": 34,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 6,
-        "galaxy_score": 21,
-        "spam": 1,
-        "volume_24h": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161603",
-      "symbol": "XDOG",
-      "name": "XDOG",
-      "snapshot_score": 87.14,
-      "gap_count": 24,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 7,
-        "spam": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "163269",
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "snapshot_score": 87.124,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 2,
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "157931",
-      "symbol": "EIGEN",
-      "name": "EigenCloud",
-      "snapshot_score": 86.971,
-      "gap_count": 10,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 2,
-        "interactions": 2,
-        "posts_active": 2,
-        "sentiment": 2,
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164394",
-      "symbol": "PILLY",
-      "name": "Pilly",
-      "snapshot_score": 86.955,
-      "gap_count": 144,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 24,
-        "contributors_active": 7,
-        "galaxy_score": 25,
-        "interactions": 7,
-        "posts_active": 7,
-        "sentiment": 22,
-        "social_dominance": 7,
-        "spam": 21,
-        "volume_24h": 24
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "163590",
-      "symbol": "SOFID",
-      "name": "SoFiUSD",
-      "snapshot_score": 86.916,
-      "gap_count": 6,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "159188",
-      "symbol": "1SOL",
-      "name": "1dollarsol",
-      "snapshot_score": 86.716,
-      "gap_count": 21,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 21
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "157602",
-      "symbol": "MOCA",
-      "name": "Moca Network",
-      "snapshot_score": 86.697,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 2,
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "157404",
-      "symbol": "HMSTR",
-      "name": "Baby Hamster Kombat",
-      "snapshot_score": 86.664,
-      "gap_count": 3,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "16508",
-      "symbol": "XEC",
-      "name": "eCash",
-      "snapshot_score": 86.503,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161992",
-      "symbol": "RLS",
-      "name": "Rayls",
-      "snapshot_score": 86.462,
-      "gap_count": 13,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164316",
-      "symbol": "HANA",
-      "name": "Hana Network",
-      "snapshot_score": 86.418,
-      "gap_count": 62,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 17,
-        "galaxy_score": 21,
-        "spam": 7,
-        "volume_24h": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "140077",
-      "symbol": "BROCCOLI",
-      "name": "Broccoli",
-      "snapshot_score": 86.402,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "162725",
-      "symbol": "YLDS",
-      "name": "YLDS",
-      "snapshot_score": 86.092,
-      "gap_count": 19,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 19
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164060",
-      "symbol": "ETCHY",
-      "name": "Etchy",
-      "snapshot_score": 85.999,
-      "gap_count": 36,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 11,
-        "galaxy_score": 13,
-        "spam": 1,
-        "volume_24h": 11
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "3672",
-      "symbol": "SKL",
-      "name": "SKALE",
-      "snapshot_score": 85.995,
-      "gap_count": 16,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 8,
-        "spam": 8
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164198",
-      "symbol": "AXIS",
-      "name": "Axis Robotics",
-      "snapshot_score": 85.978,
-      "gap_count": 44,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164388",
-      "symbol": "USDU",
-      "name": "USDu",
-      "snapshot_score": 85.976,
-      "gap_count": 64,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 18,
-        "galaxy_score": 23,
-        "spam": 5,
-        "volume_24h": 18
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "8104",
-      "symbol": "PSG",
-      "name": "Paris Saint-Germain Fan Token",
-      "snapshot_score": 85.887,
-      "gap_count": 19,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 9,
-        "spam": 10
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "2231",
-      "symbol": "BUSD",
-      "name": "Binance USD",
-      "snapshot_score": 85.872,
-      "gap_count": 17,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 3,
-        "spam": 14
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "8288",
-      "symbol": "LDO",
-      "name": "Lido DAO",
-      "snapshot_score": 85.83,
-      "gap_count": 60,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 12,
-        "interactions": 12,
-        "posts_active": 12,
-        "sentiment": 12,
-        "spam": 12
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160999",
-      "symbol": "SAHARA",
-      "name": "Sahara AI",
-      "snapshot_score": 85.687,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164261",
-      "symbol": "BP",
-      "name": "Backpack",
-      "snapshot_score": 85.602,
+      "id": "164272",
+      "symbol": "META",
+      "name": "MetaDAO",
+      "snapshot_score": 87.512,
       "gap_count": 49,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
@@ -1520,77 +410,10 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164258",
-      "symbol": "SOON",
-      "name": "SOON",
-      "snapshot_score": 85.53,
-      "gap_count": 47,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 2,
-        "galaxy_score": 19,
-        "interactions": 2,
-        "posts_active": 2,
-        "sentiment": 14,
-        "social_dominance": 2,
-        "spam": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164082",
-      "symbol": "QONE",
-      "name": "qONE",
-      "snapshot_score": 85.49,
-      "gap_count": 45,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "spam": 2,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "28087",
-      "symbol": "POKT",
-      "name": "Pocket Network",
-      "snapshot_score": 85.386,
-      "gap_count": 15,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 5,
-        "spam": 10
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161170",
-      "symbol": "USDAI",
-      "name": "USDAI",
-      "snapshot_score": 85.307,
-      "gap_count": 96,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 18,
-        "interactions": 18,
-        "posts_active": 18,
-        "sentiment": 18,
-        "social_dominance": 6,
-        "spam": 18
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161418",
-      "symbol": "M",
-      "name": "MemeCore",
-      "snapshot_score": 85.27,
+      "id": "2517",
+      "symbol": "DIA",
+      "name": "DIA",
+      "snapshot_score": 87.275,
       "gap_count": 1,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -1600,10 +423,1273 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
+      "id": "161603",
+      "symbol": "XDOG",
+      "name": "XDOG",
+      "snapshot_score": 87.185,
+      "gap_count": 23,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 7,
+        "spam": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "163590",
+      "symbol": "SOFID",
+      "name": "SoFiUSD",
+      "snapshot_score": 87.139,
+      "gap_count": 6,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 6
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "162430",
+      "symbol": "SENT",
+      "name": "Sentient",
+      "snapshot_score": 86.998,
+      "gap_count": 9,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 4,
+        "spam": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "140574",
+      "symbol": "HOME",
+      "name": "OtterHome",
+      "snapshot_score": 86.95,
+      "gap_count": 9,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 1,
+        "spam": 8
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164257",
+      "symbol": "O",
+      "name": "o1.exchange",
+      "snapshot_score": 86.929,
+      "gap_count": 18,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 18
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "157931",
+      "symbol": "EIGEN",
+      "name": "EigenCloud",
+      "snapshot_score": 86.895,
+      "gap_count": 10,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 2,
+        "interactions": 2,
+        "posts_active": 2,
+        "sentiment": 2,
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "16508",
+      "symbol": "XEC",
+      "name": "eCash",
+      "snapshot_score": 86.873,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "159308",
+      "symbol": "WOD",
+      "name": "World of Dypians",
+      "snapshot_score": 86.77,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "101031",
+      "symbol": "CORE",
+      "name": "CORE",
+      "snapshot_score": 86.755,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "73329",
+      "symbol": "WBT",
+      "name": "WhiteBIT Coin",
+      "snapshot_score": 86.702,
+      "gap_count": 16,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164168",
+      "symbol": "PEARL",
+      "name": "Pearl (PEARL)",
+      "snapshot_score": 86.666,
+      "gap_count": 40,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164285",
+      "symbol": "XTEN",
+      "name": "Extended",
+      "snapshot_score": 86.544,
+      "gap_count": 23,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 2,
+        "galaxy_score": 19,
+        "volume_24h": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "162051",
+      "symbol": "POWER",
+      "name": "Power Protocol",
+      "snapshot_score": 86.501,
+      "gap_count": 7,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 7
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "160999",
+      "symbol": "SAHARA",
+      "name": "Sahara AI",
+      "snapshot_score": 86.496,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "163275",
+      "symbol": "BATON",
+      "name": "baton",
+      "snapshot_score": 86.437,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "volume_24h": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "63640",
+      "symbol": "WKC",
+      "name": "Wiki Cat",
+      "snapshot_score": 86.385,
+      "gap_count": 48,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 9,
+        "interactions": 9,
+        "posts_active": 9,
+        "sentiment": 9,
+        "spam": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164422",
+      "symbol": "TESTNET",
+      "name": "Solana Testnet Miner",
+      "snapshot_score": 86.366,
+      "gap_count": 265,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 30,
+        "contributors_active": 29,
+        "galaxy_score": 30,
+        "interactions": 29,
+        "posts_active": 29,
+        "sentiment": 29,
+        "social_dominance": 30,
+        "spam": 29,
+        "volume_24h": 30
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164268",
+      "symbol": "CT",
+      "name": "Concrete",
+      "snapshot_score": 86.138,
+      "gap_count": 27,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 4,
+        "galaxy_score": 19,
+        "volume_24h": 4
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "67570",
+      "symbol": "EUL",
+      "name": "Euler",
+      "snapshot_score": 86.021,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164317",
+      "symbol": "CENT",
+      "name": "Incentiv",
+      "snapshot_score": 85.809,
+      "gap_count": 55,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 16,
+        "galaxy_score": 20,
+        "spam": 3,
+        "volume_24h": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164388",
+      "symbol": "USDU",
+      "name": "USDu",
+      "snapshot_score": 85.703,
+      "gap_count": 61,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 17,
+        "galaxy_score": 22,
+        "spam": 5,
+        "volume_24h": 17
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    }
+  ],
+  "all_incomplete": [
+    {
+      "id": "164298",
+      "symbol": "HOME",
+      "name": "Defi App",
+      "snapshot_score": 91.552,
+      "gap_count": 34,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 5,
+        "galaxy_score": 20,
+        "spam": 4,
+        "volume_24h": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "147747",
+      "symbol": "BIGTIME",
+      "name": "Big Time",
+      "snapshot_score": 90.743,
+      "gap_count": 6,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 2,
+        "spam": 4
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "3006",
+      "symbol": "BEL",
+      "name": "Bella Protocol",
+      "snapshot_score": 90.716,
+      "gap_count": 6,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 1,
+        "spam": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "149390",
+      "symbol": "PIXEL",
+      "name": "Pixels",
+      "snapshot_score": 90.436,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164162",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "snapshot_score": 90.232,
+      "gap_count": 40,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "163269",
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "snapshot_score": 90.091,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 2,
+        "spam": 3
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "70932",
+      "symbol": "PROM",
+      "name": "Prom",
+      "snapshot_score": 89.631,
+      "gap_count": 4,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 2,
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "160764",
+      "symbol": "ANTS",
+      "name": "AntSeed",
+      "snapshot_score": 89.179,
+      "gap_count": 24,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164064",
+      "symbol": "PREDICT",
+      "name": "Predict.fun",
+      "snapshot_score": 89.157,
+      "gap_count": 39,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 13,
+        "galaxy_score": 13,
+        "volume_24h": 13
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164419",
+      "symbol": "HEDWIG",
+      "name": "Baby Hedwig",
+      "snapshot_score": 89.137,
+      "gap_count": 257,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 29,
+        "contributors_active": 28,
+        "galaxy_score": 29,
+        "interactions": 28,
+        "posts_active": 28,
+        "sentiment": 29,
+        "social_dominance": 28,
+        "spam": 29,
+        "volume_24h": 29
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164297",
+      "symbol": "GEN",
+      "name": "GenLayer",
+      "snapshot_score": 89.123,
+      "gap_count": 54,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 17,
+        "galaxy_score": 20,
+        "volume_24h": 17
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164300",
+      "symbol": "MMT",
+      "name": "Momentum",
+      "snapshot_score": 89.046,
+      "gap_count": 20,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 20
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164167",
+      "symbol": "PI",
+      "name": "Pi Network",
+      "snapshot_score": 89.041,
+      "gap_count": 40,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164198",
+      "symbol": "AXIS",
+      "name": "Axis Robotics",
+      "snapshot_score": 88.745,
+      "gap_count": 41,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 17,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "161388",
+      "symbol": "MBG",
+      "name": "MultiBank Group",
+      "snapshot_score": 88.727,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "445",
+      "symbol": "AVA",
+      "name": "Travala.com",
+      "snapshot_score": 88.706,
+      "gap_count": 21,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 20,
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "160830",
+      "symbol": "AIOT",
+      "name": "OKZOO",
+      "snapshot_score": 88.659,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "160862",
+      "symbol": "SN51",
+      "name": "Celium",
+      "snapshot_score": 88.473,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164281",
+      "symbol": "STONK",
+      "name": "STONK",
+      "snapshot_score": 88.256,
+      "gap_count": 51,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 16,
+        "galaxy_score": 19,
+        "volume_24h": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164201",
+      "symbol": "BLUAI",
+      "name": "Bluwhale",
+      "snapshot_score": 88.052,
+      "gap_count": 41,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 17,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "148757",
+      "symbol": "PROS",
+      "name": "Pharos",
+      "snapshot_score": 88.037,
+      "gap_count": 31,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 15,
+        "spam": 1,
+        "volume_24h": 15
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164271",
+      "symbol": "MARSCOIN",
+      "name": "MarsCoin",
+      "snapshot_score": 88.005,
+      "gap_count": 19,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 19
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164265",
+      "symbol": "MET",
+      "name": "Meteora",
+      "snapshot_score": 87.873,
+      "gap_count": 18,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 18
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164058",
+      "symbol": "BONER",
+      "name": "Boner Coin",
+      "snapshot_score": 87.8,
+      "gap_count": 21,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 5,
+        "galaxy_score": 11,
+        "volume_24h": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "53844",
+      "symbol": "ZIG",
+      "name": "ZIG Finance",
+      "snapshot_score": 87.638,
+      "gap_count": 10,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 2,
+        "interactions": 2,
+        "posts_active": 2,
+        "sentiment": 2,
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164177",
+      "symbol": "KITE",
+      "name": "Kite AI",
+      "snapshot_score": 87.62,
+      "gap_count": 41,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 17,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "162728",
+      "symbol": "USDGO",
+      "name": "USDGO",
+      "snapshot_score": 87.573,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164272",
+      "symbol": "META",
+      "name": "MetaDAO",
+      "snapshot_score": 87.512,
+      "gap_count": 49,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 15,
+        "galaxy_score": 19,
+        "volume_24h": 15
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "2517",
+      "symbol": "DIA",
+      "name": "DIA",
+      "snapshot_score": 87.275,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "161603",
+      "symbol": "XDOG",
+      "name": "XDOG",
+      "snapshot_score": 87.185,
+      "gap_count": 23,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 7,
+        "spam": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "163590",
+      "symbol": "SOFID",
+      "name": "SoFiUSD",
+      "snapshot_score": 87.139,
+      "gap_count": 6,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 6
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "162430",
+      "symbol": "SENT",
+      "name": "Sentient",
+      "snapshot_score": 86.998,
+      "gap_count": 9,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 4,
+        "spam": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "140574",
+      "symbol": "HOME",
+      "name": "OtterHome",
+      "snapshot_score": 86.95,
+      "gap_count": 9,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 1,
+        "spam": 8
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164257",
+      "symbol": "O",
+      "name": "o1.exchange",
+      "snapshot_score": 86.929,
+      "gap_count": 18,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 18
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "157931",
+      "symbol": "EIGEN",
+      "name": "EigenCloud",
+      "snapshot_score": 86.895,
+      "gap_count": 10,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 2,
+        "interactions": 2,
+        "posts_active": 2,
+        "sentiment": 2,
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "16508",
+      "symbol": "XEC",
+      "name": "eCash",
+      "snapshot_score": 86.873,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "159308",
+      "symbol": "WOD",
+      "name": "World of Dypians",
+      "snapshot_score": 86.77,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "101031",
+      "symbol": "CORE",
+      "name": "CORE",
+      "snapshot_score": 86.755,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "73329",
+      "symbol": "WBT",
+      "name": "WhiteBIT Coin",
+      "snapshot_score": 86.702,
+      "gap_count": 16,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164168",
+      "symbol": "PEARL",
+      "name": "Pearl (PEARL)",
+      "snapshot_score": 86.666,
+      "gap_count": 40,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164285",
+      "symbol": "XTEN",
+      "name": "Extended",
+      "snapshot_score": 86.544,
+      "gap_count": 23,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 2,
+        "galaxy_score": 19,
+        "volume_24h": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "162051",
+      "symbol": "POWER",
+      "name": "Power Protocol",
+      "snapshot_score": 86.501,
+      "gap_count": 7,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 7
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "160999",
+      "symbol": "SAHARA",
+      "name": "Sahara AI",
+      "snapshot_score": 86.496,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "163275",
+      "symbol": "BATON",
+      "name": "baton",
+      "snapshot_score": 86.437,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "volume_24h": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "63640",
+      "symbol": "WKC",
+      "name": "Wiki Cat",
+      "snapshot_score": 86.385,
+      "gap_count": 48,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 9,
+        "interactions": 9,
+        "posts_active": 9,
+        "sentiment": 9,
+        "spam": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164422",
+      "symbol": "TESTNET",
+      "name": "Solana Testnet Miner",
+      "snapshot_score": 86.366,
+      "gap_count": 265,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 30,
+        "contributors_active": 29,
+        "galaxy_score": 30,
+        "interactions": 29,
+        "posts_active": 29,
+        "sentiment": 29,
+        "social_dominance": 30,
+        "spam": 29,
+        "volume_24h": 30
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164268",
+      "symbol": "CT",
+      "name": "Concrete",
+      "snapshot_score": 86.138,
+      "gap_count": 27,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 4,
+        "galaxy_score": 19,
+        "volume_24h": 4
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "67570",
+      "symbol": "EUL",
+      "name": "Euler",
+      "snapshot_score": 86.021,
+      "gap_count": 2,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164317",
+      "symbol": "CENT",
+      "name": "Incentiv",
+      "snapshot_score": 85.809,
+      "gap_count": 55,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 16,
+        "galaxy_score": 20,
+        "spam": 3,
+        "volume_24h": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164388",
+      "symbol": "USDU",
+      "name": "USDu",
+      "snapshot_score": 85.703,
+      "gap_count": 61,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 17,
+        "galaxy_score": 22,
+        "spam": 5,
+        "volume_24h": 17
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164082",
+      "symbol": "QONE",
+      "name": "qONE",
+      "snapshot_score": 85.635,
+      "gap_count": 42,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 16,
+        "spam": 2,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "2408",
+      "symbol": "ARPA",
+      "name": "ARPA",
+      "snapshot_score": 85.607,
+      "gap_count": 8,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 8
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164318",
+      "symbol": "JCT",
+      "name": "Janction",
+      "snapshot_score": 85.443,
+      "gap_count": 52,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 16,
+        "galaxy_score": 20,
+        "volume_24h": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164305",
+      "symbol": "SI",
+      "name": "Super Inu",
+      "snapshot_score": 85.335,
+      "gap_count": 31,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 5,
+        "galaxy_score": 20,
+        "spam": 1,
+        "volume_24h": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164316",
+      "symbol": "HANA",
+      "name": "Hana Network",
+      "snapshot_score": 85.323,
+      "gap_count": 59,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 16,
+        "galaxy_score": 20,
+        "spam": 7,
+        "volume_24h": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "161223",
+      "symbol": "RUJI",
+      "name": "Rujira",
+      "snapshot_score": 85.289,
+      "gap_count": 13,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 13
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "72737",
+      "symbol": "GEOD",
+      "name": "GEODNET",
+      "snapshot_score": 85.271,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "73852",
+      "symbol": "METAL",
+      "name": "Metal Blockchain",
+      "snapshot_score": 85.252,
+      "gap_count": 16,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 3,
+        "interactions": 3,
+        "posts_active": 3,
+        "sentiment": 4,
+        "spam": 3
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "17211",
+      "symbol": "ALICE",
+      "name": "My Neighbor Alice",
+      "snapshot_score": 85.152,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "12529",
+      "symbol": "AIOZ",
+      "name": "AIOZ Network",
+      "snapshot_score": 85.086,
+      "gap_count": 15,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 3,
+        "interactions": 3,
+        "posts_active": 3,
+        "sentiment": 3,
+        "spam": 3
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "152186",
+      "symbol": "BB",
+      "name": "BounceBit",
+      "snapshot_score": 85.041,
+      "gap_count": 3,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 3
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164290",
+      "symbol": "AI",
+      "name": "Artificial Inu",
+      "snapshot_score": 84.987,
+      "gap_count": 30,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 5,
+        "galaxy_score": 20,
+        "volume_24h": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "161524",
+      "symbol": "TAKE",
+      "name": "OVERTAKE",
+      "snapshot_score": 84.887,
+      "gap_count": 3,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 3
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "22117",
+      "symbol": "VR",
+      "name": "Victoria VR",
+      "snapshot_score": 84.823,
+      "gap_count": 35,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 3,
+        "interactions": 3,
+        "posts_active": 3,
+        "sentiment": 11,
+        "spam": 15
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164278",
+      "symbol": "SKR",
+      "name": "Seeker",
+      "snapshot_score": 84.814,
+      "gap_count": 19,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 19
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "162725",
+      "symbol": "YLDS",
+      "name": "YLDS",
+      "snapshot_score": 84.722,
+      "gap_count": 19,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 19
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
       "id": "158164",
       "symbol": "DBR",
       "name": "deBridge",
-      "snapshot_score": 85.261,
+      "snapshot_score": 84.669,
       "gap_count": 22,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -1617,27 +1703,109 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "159432",
-      "symbol": "MOVE",
-      "name": "Movement",
-      "snapshot_score": 85.246,
-      "gap_count": 1,
+      "id": "113764",
+      "symbol": "LMWR",
+      "name": "LimeWire",
+      "snapshot_score": 84.601,
+      "gap_count": 19,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
+        "sentiment": 9,
+        "spam": 10
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "157602",
+      "symbol": "MOCA",
+      "name": "Moca Network",
+      "snapshot_score": 84.578,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 2,
+        "spam": 3
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "8288",
+      "symbol": "LDO",
+      "name": "Lido DAO",
+      "snapshot_score": 84.56,
+      "gap_count": 60,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 12,
+        "interactions": 12,
+        "posts_active": 12,
+        "sentiment": 12,
+        "spam": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "161292",
+      "symbol": "ZORA",
+      "name": "Zora",
+      "snapshot_score": 84.34,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 4,
         "spam": 1
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "2517",
-      "symbol": "DIA",
-      "name": "DIA",
-      "snapshot_score": 85.165,
-      "gap_count": 1,
+      "id": "161738",
+      "symbol": "TRUTH",
+      "name": "Swarm Network",
+      "snapshot_score": 84.221,
+      "gap_count": 11,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "spam": 1
+        "sentiment": 9,
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164414",
+      "symbol": "FLYTRADER",
+      "name": "FlyTrader",
+      "snapshot_score": 84.217,
+      "gap_count": 252,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 28,
+        "contributors_active": 28,
+        "galaxy_score": 28,
+        "interactions": 28,
+        "posts_active": 28,
+        "sentiment": 28,
+        "social_dominance": 28,
+        "spam": 28,
+        "volume_24h": 28
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "163369",
+      "symbol": "MUSEBOOK",
+      "name": "MUSEBOOK",
+      "snapshot_score": 84.087,
+      "gap_count": 17,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 13,
+        "spam": 4
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
@@ -1646,126 +1814,146 @@
       "id": "161389",
       "symbol": "XNY",
       "name": "XnY",
-      "snapshot_score": 85.072,
-      "gap_count": 20,
+      "snapshot_score": 84.059,
+      "gap_count": 19,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
         "sentiment": 7,
-        "spam": 13
+        "spam": 12
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "160700",
-      "symbol": "NOICE",
-      "name": "noice",
-      "snapshot_score": 85.064,
-      "gap_count": 18,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 1,
-        "interactions": 1,
-        "posts_active": 1,
-        "sentiment": 11,
-        "social_dominance": 1,
-        "spam": 3
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164064",
-      "symbol": "PREDICT",
-      "name": "Predict.fun",
-      "snapshot_score": 85.024,
-      "gap_count": 42,
+      "id": "164081",
+      "symbol": "SOQ",
+      "name": "Soqucoin",
+      "snapshot_score": 84.037,
+      "gap_count": 124,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "close": 14,
-        "galaxy_score": 14,
-        "volume_24h": 14
+        "close": 12,
+        "contributors_active": 14,
+        "galaxy_score": 16,
+        "interactions": 14,
+        "posts_active": 14,
+        "sentiment": 14,
+        "social_dominance": 14,
+        "spam": 14,
+        "volume_24h": 12
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164318",
-      "symbol": "JCT",
-      "name": "Janction",
-      "snapshot_score": 84.99,
-      "gap_count": 55,
+      "id": "161592",
+      "symbol": "UB",
+      "name": "Unibase",
+      "snapshot_score": 83.972,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "161112",
+      "symbol": "ONYC",
+      "name": "ONyc",
+      "snapshot_score": 83.966,
+      "gap_count": 1,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164413",
+      "symbol": "FREENET",
+      "name": "FreenetOrg",
+      "snapshot_score": 83.958,
+      "gap_count": 252,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 28,
+        "contributors_active": 28,
+        "galaxy_score": 28,
+        "interactions": 28,
+        "posts_active": 28,
+        "sentiment": 28,
+        "social_dominance": 28,
+        "spam": 28,
+        "volume_24h": 28
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "108248",
+      "symbol": "ID",
+      "name": "SPACE ID",
+      "snapshot_score": 83.957,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 3,
+        "spam": 2
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "161735",
+      "symbol": "CTM",
+      "name": "c8ntinuum",
+      "snapshot_score": 83.935,
+      "gap_count": 3,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 2,
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "8104",
+      "symbol": "PSG",
+      "name": "Paris Saint-Germain Fan Token",
+      "snapshot_score": 83.86,
+      "gap_count": 19,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 9,
+        "spam": 10
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "141050",
+      "symbol": "SBC",
+      "name": "Stable Coin",
+      "snapshot_score": 83.821,
+      "gap_count": 56,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
         "close": 17,
-        "galaxy_score": 21,
+        "galaxy_score": 22,
         "volume_24h": 17
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164257",
-      "symbol": "O",
-      "name": "o1.exchange",
-      "snapshot_score": 84.965,
-      "gap_count": 19,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 19
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164058",
-      "symbol": "BONER",
-      "name": "Boner Coin",
-      "snapshot_score": 84.952,
-      "gap_count": 24,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 6,
-        "galaxy_score": 12,
-        "volume_24h": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "147747",
-      "symbol": "BIGTIME",
-      "name": "Big Time",
-      "snapshot_score": 84.772,
-      "gap_count": 6,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 2,
-        "spam": 4
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164301",
-      "symbol": "NEET",
-      "name": "NEET",
-      "snapshot_score": 84.743,
-      "gap_count": 53,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 16,
-        "galaxy_score": 21,
-        "volume_24h": 16
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "162051",
-      "symbol": "POWER",
-      "name": "Power Protocol",
-      "snapshot_score": 84.66,
+      "id": "116",
+      "symbol": "LRC",
+      "name": "Loopring",
+      "snapshot_score": 83.722,
       "gap_count": 8,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -1775,111 +1963,65 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164278",
-      "symbol": "SKR",
-      "name": "Seeker",
-      "snapshot_score": 84.639,
-      "gap_count": 20,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 20
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "64233",
-      "symbol": "GTC",
-      "name": "Gitcoin",
-      "snapshot_score": 84.627,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "72737",
-      "symbol": "GEOD",
-      "name": "GEODNET",
-      "snapshot_score": 84.625,
-      "gap_count": 1,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 1
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "14001",
-      "symbol": "PNG",
-      "name": "Pangolin",
-      "snapshot_score": 84.594,
-      "gap_count": 5,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 1,
-        "spam": 4
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "161652",
-      "symbol": "RICE",
-      "name": "RICE AI",
-      "snapshot_score": 84.563,
-      "gap_count": 11,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 11
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "160509",
-      "symbol": "GORK",
-      "name": "New XAI gork",
-      "snapshot_score": 84.488,
-      "gap_count": 25,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "sentiment": 8,
-        "spam": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164414",
-      "symbol": "FLYTRADER",
-      "name": "FlyTrader",
-      "snapshot_score": 84.469,
-      "gap_count": 261,
+      "id": "164215",
+      "symbol": "AEON",
+      "name": "AEON (AEON)",
+      "snapshot_score": 83.716,
+      "gap_count": 41,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "close": 29,
-        "contributors_active": 29,
-        "galaxy_score": 29,
-        "interactions": 29,
-        "posts_active": 29,
-        "sentiment": 29,
-        "social_dominance": 29,
-        "spam": 29,
-        "volume_24h": 29
+        "close": 12,
+        "galaxy_score": 17,
+        "volume_24h": 12
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "2122",
-      "symbol": "GT",
-      "name": "Gate",
-      "snapshot_score": 84.341,
+      "id": "159435",
+      "symbol": "UFD",
+      "name": "Unicorn Fart Dust",
+      "snapshot_score": 83.705,
+      "gap_count": 10,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "galaxy_score": 10
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "19665",
+      "symbol": "ATLAS",
+      "name": "Star Atlas",
+      "snapshot_score": 83.686,
+      "gap_count": 9,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 3,
+        "spam": 6
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "3182",
+      "symbol": "XVS",
+      "name": "Venus",
+      "snapshot_score": 83.682,
+      "gap_count": 3,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 3
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "7742",
+      "symbol": "1INCH",
+      "name": "1inch",
+      "snapshot_score": 83.667,
       "gap_count": 1,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -1889,28 +2031,14 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "16812",
-      "symbol": "C98",
-      "name": "Coin98",
-      "snapshot_score": 84.252,
-      "gap_count": 17,
+      "id": "2263",
+      "symbol": "HUNT",
+      "name": "HUNT Token",
+      "snapshot_score": 83.617,
+      "gap_count": 3,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "sentiment": 2,
-        "spam": 15
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "162728",
-      "symbol": "USDGO",
-      "name": "USDGO",
-      "snapshot_score": 84.251,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
+        "spam": 3
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
@@ -1919,7 +2047,7 @@
       "id": "157704",
       "symbol": "CATI",
       "name": "CATIZEN",
-      "snapshot_score": 84.219,
+      "snapshot_score": 83.617,
       "gap_count": 8,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -1930,63 +2058,50 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164418",
-      "symbol": "STRATO",
-      "name": "Ethereum STRATO",
-      "snapshot_score": 84.209,
-      "gap_count": 138,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 30,
-        "contributors_active": 2,
-        "galaxy_score": 30,
-        "interactions": 2,
-        "posts_active": 2,
-        "sentiment": 5,
-        "social_dominance": 30,
-        "spam": 7,
-        "volume_24h": 30
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "159253",
-      "symbol": "BERT",
-      "name": "Bertram The Pomeranian",
-      "snapshot_score": 84.206,
+      "id": "2032",
+      "symbol": "WIN",
+      "name": "WINkLink",
+      "snapshot_score": 83.572,
       "gap_count": 6,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 6
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164215",
-      "symbol": "AEON",
-      "name": "AEON (AEON)",
-      "snapshot_score": 84.166,
-      "gap_count": 44,
       "reason": "MISSING PRICE BARS",
       "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "volume_24h": 13
+        "close": 3,
+        "volume_24h": 3
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "157489",
-      "symbol": "RATS",
-      "name": "rats",
-      "snapshot_score": 84.165,
-      "gap_count": 1,
+      "id": "164409",
+      "symbol": "ZOGE",
+      "name": "ZOGE",
+      "snapshot_score": 83.566,
+      "gap_count": 141,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 27,
+        "contributors_active": 10,
+        "galaxy_score": 27,
+        "interactions": 10,
+        "posts_active": 10,
+        "sentiment": 10,
+        "social_dominance": 10,
+        "spam": 10,
+        "volume_24h": 27
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164296",
+      "symbol": "EDGE",
+      "name": "Definitive",
+      "snapshot_score": 83.537,
+      "gap_count": 23,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "sentiment": 1
+        "galaxy_score": 20,
+        "spam": 3
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
@@ -1995,7 +2110,7 @@
       "id": "163955",
       "symbol": "HUSS",
       "name": "Huss",
-      "snapshot_score": 84.16,
+      "snapshot_score": 83.472,
       "gap_count": 2,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -2005,24 +2120,94 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "64391",
-      "symbol": "SUPER",
-      "name": "SuperVerse",
-      "snapshot_score": 84.079,
-      "gap_count": 6,
+      "id": "150282",
+      "symbol": "ATS",
+      "name": "Alltoscan",
+      "snapshot_score": 83.448,
+      "gap_count": 14,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "sentiment": 4,
-        "spam": 2
+        "sentiment": 6,
+        "spam": 8
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "150564",
-      "symbol": "SHFL",
-      "name": "Shuffle",
-      "snapshot_score": 83.98,
+      "id": "910",
+      "symbol": "UQC",
+      "name": "Uquid Coin",
+      "snapshot_score": 83.354,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "57562",
+      "symbol": "COW",
+      "name": "CoW Protocol",
+      "snapshot_score": 83.311,
+      "gap_count": 4,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 4
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "14001",
+      "symbol": "PNG",
+      "name": "Pangolin",
+      "snapshot_score": 83.287,
+      "gap_count": 5,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "sentiment": 1,
+        "spam": 4
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "141197",
+      "symbol": "APEPE",
+      "name": "Ape and Pepe",
+      "snapshot_score": 83.21,
+      "gap_count": 76,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 15,
+        "interactions": 15,
+        "posts_active": 15,
+        "sentiment": 15,
+        "spam": 16
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "158206",
+      "symbol": "KAIA",
+      "name": "Kaia",
+      "snapshot_score": 83.169,
+      "gap_count": 4,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 4
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "162739",
+      "symbol": "BSB",
+      "name": "Block Street",
+      "snapshot_score": 83.16,
       "gap_count": 1,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
@@ -2032,210 +2217,191 @@
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "162056",
-      "symbol": "VOOI",
-      "name": "VOOI",
-      "snapshot_score": 83.948,
-      "gap_count": 4,
+      "id": "161992",
+      "symbol": "RLS",
+      "name": "Rayls",
+      "snapshot_score": 83.091,
+      "gap_count": 13,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "spam": 4
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "299",
-      "symbol": "ADX",
-      "name": "heyAura",
-      "snapshot_score": 83.941,
-      "gap_count": 65,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "contributors_active": 13,
-        "interactions": 13,
-        "posts_active": 13,
-        "sentiment": 13,
         "spam": 13
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "149436",
-      "symbol": "GTAI",
-      "name": "GT Protocol",
-      "snapshot_score": 83.939,
-      "gap_count": 74,
+      "id": "35",
+      "symbol": "DCR",
+      "name": "Decred",
+      "snapshot_score": 83.088,
+      "gap_count": 31,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "contributors_active": 9,
-        "galaxy_score": 11,
-        "interactions": 9,
-        "posts_active": 9,
-        "sentiment": 9,
-        "social_dominance": 9,
-        "spam": 18
+        "contributors_active": 6,
+        "interactions": 6,
+        "posts_active": 6,
+        "sentiment": 6,
+        "spam": 7
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "159248",
-      "symbol": "BLUE",
-      "name": "Bluefin",
-      "snapshot_score": 83.917,
-      "gap_count": 4,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 4
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164313",
-      "symbol": "COLLECT",
-      "name": "Collect on Fanable",
-      "snapshot_score": 83.906,
-      "gap_count": 62,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 17,
-        "galaxy_score": 21,
-        "sentiment": 1,
-        "spam": 6,
-        "volume_24h": 17
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164271",
-      "symbol": "MARSCOIN",
-      "name": "MarsCoin",
-      "snapshot_score": 83.815,
-      "gap_count": 20,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "galaxy_score": 20
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164299",
-      "symbol": "LAB",
-      "name": "LAB",
-      "snapshot_score": 83.77,
-      "gap_count": 57,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 16,
-        "galaxy_score": 21,
-        "sentiment": 1,
-        "spam": 3,
-        "volume_24h": 16
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164217",
-      "symbol": "CON",
-      "name": "ConConAI",
-      "snapshot_score": 83.755,
-      "gap_count": 44,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "141050",
-      "symbol": "SBC",
-      "name": "Stable Coin",
-      "snapshot_score": 83.693,
-      "gap_count": 59,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 18,
-        "galaxy_score": 23,
-        "volume_24h": 18
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "53761",
-      "symbol": "WILD",
-      "name": "Wilder World",
-      "snapshot_score": 83.547,
-      "gap_count": 2,
-      "reason": "MISSING PROVIDER FIELDS",
-      "missing_fields": {
-        "spam": 2
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "163872",
-      "symbol": "SHOPINX",
-      "name": "ShopinX",
-      "snapshot_score": 83.522,
+      "id": "160825",
+      "symbol": "STO",
+      "name": "StakeStone",
+      "snapshot_score": 83.067,
       "gap_count": 3,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "spam": 3
+        "sentiment": 2,
+        "spam": 1
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
     },
     {
-      "id": "164272",
-      "symbol": "META",
-      "name": "MetaDAO",
-      "snapshot_score": 83.485,
-      "gap_count": 52,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 16,
-        "galaxy_score": 20,
-        "volume_24h": 16
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "164163",
-      "symbol": "U",
-      "name": "United Stables",
-      "snapshot_score": 83.403,
-      "gap_count": 45,
-      "reason": "MISSING PRICE BARS",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 18,
-        "spam": 1,
-        "volume_24h": 13
-      },
-      "history_error": "",
-      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
-    },
-    {
-      "id": "2143",
-      "symbol": "KAVA",
-      "name": "Kava",
-      "snapshot_score": 83.4,
-      "gap_count": 6,
+      "id": "2122",
+      "symbol": "GT",
+      "name": "Gate",
+      "snapshot_score": 82.987,
+      "gap_count": 1,
       "reason": "MISSING PROVIDER FIELDS",
       "missing_fields": {
-        "spam": 6
+        "spam": 1
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164394",
+      "symbol": "PILLY",
+      "name": "Pilly",
+      "snapshot_score": 82.963,
+      "gap_count": 141,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 23,
+        "contributors_active": 7,
+        "galaxy_score": 24,
+        "interactions": 7,
+        "posts_active": 7,
+        "sentiment": 22,
+        "social_dominance": 7,
+        "spam": 21,
+        "volume_24h": 23
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164055",
+      "symbol": "CLAWDE",
+      "name": "CLAWDE",
+      "snapshot_score": 82.95,
+      "gap_count": 53,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 11,
+        "galaxy_score": 11,
+        "sentiment": 11,
+        "spam": 9,
+        "volume_24h": 11
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "114674",
+      "symbol": "CYBER",
+      "name": "CyberConnect",
+      "snapshot_score": 82.933,
+      "gap_count": 9,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 9
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "158888",
+      "symbol": "RWA",
+      "name": "RWA Inc.",
+      "snapshot_score": 82.906,
+      "gap_count": 7,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "spam": 7
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164165",
+      "symbol": "RAIN",
+      "name": "Rain",
+      "snapshot_score": 82.804,
+      "gap_count": 40,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164308",
+      "symbol": "TRUST",
+      "name": "Intuition",
+      "snapshot_score": 82.757,
+      "gap_count": 34,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 5,
+        "galaxy_score": 20,
+        "spam": 4,
+        "volume_24h": 5
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "151572",
+      "symbol": "LNQ",
+      "name": "LinqAI",
+      "snapshot_score": 82.708,
+      "gap_count": 85,
+      "reason": "MISSING PROVIDER FIELDS",
+      "missing_fields": {
+        "contributors_active": 15,
+        "interactions": 15,
+        "posts_active": 15,
+        "sentiment": 15,
+        "spam": 25
+      },
+      "history_error": "",
+      "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
+    },
+    {
+      "id": "164398",
+      "symbol": "QAVVI",
+      "name": "Qavvi",
+      "snapshot_score": 82.673,
+      "gap_count": 219,
+      "reason": "MISSING PRICE BARS",
+      "missing_fields": {
+        "close": 25,
+        "contributors_active": 24,
+        "galaxy_score": 25,
+        "interactions": 24,
+        "posts_active": 24,
+        "sentiment": 24,
+        "social_dominance": 24,
+        "spam": 24,
+        "volume_24h": 25
       },
       "history_error": "",
       "action": "VERIFY PROVIDER AVAILABILITY; NO IMPUTATION"
