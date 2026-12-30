@@ -1,0 +1,28 @@
+{
+  "cutoff": "2026-12-29",
+  "calibration": "EXPERIMENTAL RESEARCH DEFAULTS",
+  "parameters": {
+    "BULLISH": {
+      "width": 0.05,
+      "proximity": 0.05,
+      "cross_days": 10
+    },
+    "BEARISH": {
+      "width": 0.05,
+      "proximity": 0.05,
+      "cross_days": 10
+    }
+  },
+  "verified_exchange_histories": 47,
+  "analyzed_radar_rows": 300,
+  "evaluated_radar_rows": 43,
+  "stage_counts": {
+    "NOT_EVALUATED": 257,
+    "ALIGNED_EXTENDED": 31,
+    "OTHER_DIRECTIONAL": 11,
+    "FRESH_CROSS": 1
+  },
+  "archive_blockers": {},
+  "legacy_score_unchanged": true,
+  "alert_policy": "Research only; no alerts sent by scoring module."
+}
