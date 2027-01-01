@@ -147,13 +147,14 @@ def fetch_scans(repo, ref, max_scans):
         return response
     commits=[]
     page=1
+    page_size=min(100,max_scans)
     while len(commits)<max_scans:
         batch=get("/commits",params={"path":"reports/radar_candidates.csv","sha":ref,
-                                    "per_page":min(100,max_scans-len(commits)),"page":page}).json()
+                                    "per_page":page_size,"page":page}).json()
         if not batch:
             break
         commits.extend(batch)
-        if len(batch)<min(100,max_scans-len(commits)+len(batch)):
+        if len(batch)<page_size:
             break
         page+=1
     scans,errors=[],[]
