@@ -1,0 +1,80 @@
+name: Volume acceleration research backtest
+
+on:
+  pull_request:
+    paths:
+      - volume_acceleration.py
+      - tools/backtest_volume_acceleration.py
+      - tools/backtest_volume_intraday.py
+      - tests/test_volume_acceleration.py
+      - .github/workflows/volume-acceleration-backtest.yml
+  workflow_dispatch:
+    inputs:
+      max_scans:
+        description: "Number of historical report commits to retrieve (2-180)"
+        default: "90"
+        required: true
+      intraday:
+        description: "Also run verified 4-hour exchange pilot"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  archive-backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Test causal volume research
+        run: python -m unittest discover -s tests -p test_volume_acceleration.py -v
+      - name: Rank latest committed snapshot as a dry run
+        run: python volume_acceleration.py
+      - name: Replay point-in-time production snapshots
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_REF: ${{ github.event.pull_request.base.sha || github.sha }}
+          MAX_SCANS: ${{ inputs.max_scans || '60' }}
+        run: python tools/backtest_volume_acceleration.py --ref "$SOURCE_REF" --max-scans "$MAX_SCANS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: volume-acceleration-research
+          path: |
+            volume_acceleration_backtest.json
+            volume_acceleration_backtest.events.csv
+            reports/volume_acceleration_radar.csv
+            reports/volume_acceleration_radar.json
+            reports/volume_acceleration_coverage.json
+          if-no-files-found: warn
+          retention-days: 30
+  intraday-pilot:
+    if: github.event_name == 'workflow_dispatch' && inputs.intraday
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Test validated 4-hour volume lead-lag relationships
+        shell: bash
+        run: |
+          CUTOFF=$(python -c 'import json; print(json.load(open("reports/ema_refresh_latest.json"))["required_completed_day"])')
+          python tools/backtest_volume_intraday.py --cutoff "$CUTOFF"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: volume-intraday-research
+          path: volume_intraday_backtest.json
+          if-no-files-found: warn
+          retention-days: 30
