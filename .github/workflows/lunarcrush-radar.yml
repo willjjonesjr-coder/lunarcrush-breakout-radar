@@ -82,6 +82,18 @@ jobs:
         if: steps.start_date.outputs.run_scan == 'true'
         run: python directional_ema.py
 
+      - name: Rank independent volume acceleration research
+        if: steps.start_date.outputs.run_scan == 'true'
+        continue-on-error: true
+        shell: bash
+        run: |
+          rm -f reports/volume_acceleration_radar.csv reports/volume_acceleration_radar.json reports/volume_acceleration_coverage.json
+          if ! python volume_acceleration.py; then
+            rm -f reports/volume_acceleration_radar.csv reports/volume_acceleration_radar.json
+            printf '{"status":"FAILED","alert_policy":"Research only; no alerts"}\n' > reports/volume_acceleration_coverage.json
+            exit 1
+          fi
+
       - name: Prioritize vetted EMA expansion candidates
         if: steps.start_date.outputs.run_scan == 'true'
         run: python tools/ema_expansion_queue.py
@@ -160,6 +172,13 @@ jobs:
           for REPORT in radar_candidates.csv radar_candidates.json separated_assets.csv separated_assets.json radar_coverage.json radar_cohort_quality_latest.json daily_spike_history.csv daily_spike_history.json volume_surge_latest.json ema_refresh_latest.json ema_inventory_coverage_latest.json production_readiness.json history_gap_triage.json history_recovery_queue.json radar_sortable.html directional_ema_radar.csv directional_ema_radar.json directional_ema_coverage.json undervaluation_radar.json market_regime.csv market_regime_latest.json market_regime_inventory.csv; do
             cp "reports/$REPORT" "reports/archive/${DAY}_${REPORT}"
           done
+          for REPORT in volume_acceleration_radar.csv volume_acceleration_radar.json volume_acceleration_coverage.json; do
+            if [[ -f "reports/$REPORT" ]]; then
+              cp "reports/$REPORT" "reports/archive/${DAY}_${REPORT}"
+            else
+              rm -f "reports/archive/${DAY}_${REPORT}"
+            fi
+          done
 
       - name: Publish data coverage summary
         if: steps.start_date.outputs.run_scan == 'true'
@@ -237,6 +256,9 @@ jobs:
             reports/directional_ema_radar.csv
             reports/directional_ema_radar.json
             reports/directional_ema_coverage.json
+            reports/volume_acceleration_radar.csv
+            reports/volume_acceleration_radar.json
+            reports/volume_acceleration_coverage.json
             reports/ema_expansion_review_queue.csv
             reports/ema_expansion_review_queue.json
             reports/ema_refresh_latest.json
