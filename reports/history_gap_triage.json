@@ -1,19 +1,19 @@
 {
-  "incomplete_candidates": 90,
+  "incomplete_candidates": 104,
   "issue_categories": {
-    "PROVIDER FIELD GAPS": 60,
-    "MISSING DAILY BARS": 30
+    "PROVIDER FIELD GAPS": 69,
+    "MISSING DAILY BARS": 35
   },
   "affected_assets_by_field": {
-    "spam": 64,
-    "sentiment": 37,
-    "galaxy_score": 34,
-    "volume_24h": 32,
-    "close": 30,
-    "contributors_active": 11,
-    "interactions": 11,
-    "posts_active": 11,
-    "social_dominance": 5
+    "spam": 77,
+    "sentiment": 51,
+    "galaxy_score": 42,
+    "volume_24h": 36,
+    "close": 35,
+    "contributors_active": 23,
+    "interactions": 23,
+    "posts_active": 23,
+    "social_dominance": 10
   },
   "candidates": [
     {
@@ -24,13 +24,13 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 9,
-        "galaxy_score": 14,
-        "volume_24h": 9
+        "close": 8,
+        "galaxy_score": 13,
+        "volume_24h": 8
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164254",
@@ -40,77 +40,14 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 10,
-        "galaxy_score": 15,
+        "close": 9,
+        "galaxy_score": 14,
         "spam": 2,
-        "volume_24h": 10
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164215",
-      "symbol": "AEON",
-      "name": "AEON (AEON)",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 9,
-        "galaxy_score": 14,
         "volume_24h": 9
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164290",
-      "symbol": "AI",
-      "name": "Artificial Inu",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 2,
-        "galaxy_score": 17,
-        "volume_24h": 2
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "160764",
-      "symbol": "ANTS",
-      "name": "AntSeed",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 9,
-        "volume_24h": 9
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164198",
-      "symbol": "AXIS",
-      "name": "Axis Robotics",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 9,
-        "galaxy_score": 14,
-        "volume_24h": 9
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164293",
@@ -120,30 +57,46 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 2,
-        "galaxy_score": 17,
+        "close": 1,
+        "galaxy_score": 16,
         "spam": 5,
-        "volume_24h": 2
+        "volume_24h": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "164201",
-      "symbol": "BLUAI",
-      "name": "Bluwhale",
+      "id": "164294",
+      "symbol": "BIRB",
+      "name": "Moonbirds",
       "data_status": "PARTIAL HISTORY",
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 9,
-        "galaxy_score": 14,
-        "volume_24h": 9
+        "close": 1,
+        "galaxy_score": 16,
+        "volume_24h": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164162",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 8,
+        "galaxy_score": 12,
+        "volume_24h": 8
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164055",
@@ -153,15 +106,15 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 8,
-        "galaxy_score": 8,
-        "sentiment": 8,
-        "spam": 6,
-        "volume_24h": 8
+        "close": 7,
+        "galaxy_score": 7,
+        "sentiment": 7,
+        "spam": 5,
+        "volume_24h": 7
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "553",
@@ -171,13 +124,13 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 2,
+        "close": 1,
         "spam": 1,
-        "volume_24h": 2
+        "volume_24h": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164313",
@@ -187,32 +140,92 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
+        "close": 12,
+        "galaxy_score": 16,
         "sentiment": 1,
         "spam": 6,
-        "volume_24h": 13
+        "volume_24h": 12
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "164060",
-      "symbol": "ETCHY",
-      "name": "Etchy",
+      "id": "164435",
+      "symbol": "FAUCET",
+      "name": "self-replicating faucet",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 29,
+        "contributors_active": 7,
+        "galaxy_score": 29,
+        "interactions": 7,
+        "posts_active": 7,
+        "sentiment": 22,
+        "social_dominance": 7,
+        "spam": 21,
+        "volume_24h": 29
+      },
+      "missing_features": "sentiment_change,social_dominance_change,volume_accel,social_price_divergence,galaxy_score_change,price_change_7d,spam_change,volume_daily_accel,engagement_daily_accel",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164438",
+      "symbol": "GABL",
+      "name": "Gabl TV",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 29,
+        "contributors_active": 29,
+        "galaxy_score": 29,
+        "interactions": 29,
+        "posts_active": 29,
+        "sentiment": 29,
+        "social_dominance": 29,
+        "spam": 29,
+        "volume_24h": 29
+      },
+      "missing_features": "social_accel,contributor_accel,engagement_accel,sentiment_change,social_dominance_change,volume_accel,social_price_divergence,galaxy_score_change,price_change_7d,spam_change,volume_daily_accel,engagement_daily_accel",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164297",
+      "symbol": "GEN",
+      "name": "GenLayer",
       "data_status": "PARTIAL HISTORY",
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 7,
-        "galaxy_score": 9,
-        "spam": 1,
-        "volume_24h": 7
+        "close": 13,
+        "galaxy_score": 16,
+        "volume_24h": 13
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164298",
+      "symbol": "HOME",
+      "name": "Defi App",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 1,
+        "galaxy_score": 16,
+        "spam": 4,
+        "volume_24h": 1
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164318",
@@ -222,13 +235,13 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "volume_24h": 13
+        "close": 12,
+        "galaxy_score": 16,
+        "volume_24h": 12
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164177",
@@ -238,36 +251,211 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 9,
-        "galaxy_score": 14,
-        "volume_24h": 9
+        "close": 8,
+        "galaxy_score": 13,
+        "volume_24h": 8
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "164275",
-      "symbol": "MUSD",
-      "name": "MetaMask USD",
+      "id": "164437",
+      "symbol": "LEANBOY",
+      "name": "leanboy",
       "data_status": "INSUFFICIENT DATA",
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 12,
-        "galaxy_score": 16,
-        "sentiment": 4,
-        "spam": 9,
-        "volume_24h": 12
+        "close": 29,
+        "contributors_active": 29,
+        "galaxy_score": 29,
+        "interactions": 29,
+        "posts_active": 29,
+        "sentiment": 29,
+        "social_dominance": 29,
+        "spam": 29,
+        "volume_24h": 29
       },
-      "missing_features": "spam_change",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "social_accel,contributor_accel,engagement_accel,sentiment_change,social_dominance_change,volume_accel,social_price_divergence,galaxy_score_change,price_change_7d,spam_change,volume_daily_accel,engagement_daily_accel",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164272",
+      "symbol": "META",
+      "name": "MetaDAO",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 11,
+        "galaxy_score": 15,
+        "volume_24h": 11
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164301",
+      "symbol": "NEET",
+      "name": "NEET",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 11,
+        "galaxy_score": 16,
+        "volume_24h": 11
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164395",
       "symbol": "OBLIT",
       "name": "Oblit",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 20,
+        "contributors_active": 19,
+        "galaxy_score": 20,
+        "interactions": 19,
+        "posts_active": 19,
+        "sentiment": 19,
+        "social_dominance": 19,
+        "spam": 19,
+        "volume_24h": 20
+      },
+      "missing_features": "social_accel,contributor_accel,engagement_accel,volume_accel,social_price_divergence",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164191",
+      "symbol": "ORBIO",
+      "name": "Orbio.so",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 8,
+        "galaxy_score": 13,
+        "sentiment": 8,
+        "spam": 1,
+        "volume_24h": 8
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164168",
+      "symbol": "PEARL",
+      "name": "Pearl (PEARL)",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 8,
+        "galaxy_score": 12,
+        "volume_24h": 8
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164167",
+      "symbol": "PI",
+      "name": "Pi Network",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 8,
+        "galaxy_score": 12,
+        "volume_24h": 8
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164182",
+      "symbol": "POD",
+      "name": "Dolphin",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 8,
+        "galaxy_score": 13,
+        "sentiment": 1,
+        "spam": 5,
+        "volume_24h": 8
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164064",
+      "symbol": "PREDICT",
+      "name": "Predict.fun",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 9,
+        "galaxy_score": 9,
+        "volume_24h": 9
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164197",
+      "symbol": "PRL",
+      "name": "Perle",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 8,
+        "galaxy_score": 13,
+        "spam": 1,
+        "volume_24h": 8
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "148757",
+      "symbol": "PROS",
+      "name": "Pharos",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 11,
+        "spam": 1,
+        "volume_24h": 11
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164398",
+      "symbol": "QAVVI",
+      "name": "Qavvi",
       "data_status": "INSUFFICIENT DATA",
       "priority": "MISSING DAILY BARS",
       "history_error": "",
@@ -283,89 +471,8 @@
         "volume_24h": 21
       },
       "missing_features": "social_accel,contributor_accel,engagement_accel,volume_accel,social_price_divergence",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164168",
-      "symbol": "PEARL",
-      "name": "Pearl (PEARL)",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 9,
-        "galaxy_score": 13,
-        "volume_24h": 9
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164167",
-      "symbol": "PI",
-      "name": "Pi Network",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 9,
-        "galaxy_score": 13,
-        "volume_24h": 9
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164064",
-      "symbol": "PREDICT",
-      "name": "Predict.fun",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 10,
-        "galaxy_score": 10,
-        "volume_24h": 10
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164197",
-      "symbol": "PRL",
-      "name": "Perle",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 9,
-        "galaxy_score": 14,
-        "spam": 1,
-        "volume_24h": 9
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "148757",
-      "symbol": "PROS",
-      "name": "Pharos",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 12,
-        "spam": 1,
-        "volume_24h": 12
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164389",
@@ -375,36 +482,69 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 19,
-        "contributors_active": 17,
-        "galaxy_score": 19,
-        "interactions": 17,
-        "posts_active": 17,
-        "sentiment": 17,
-        "social_dominance": 17,
-        "spam": 17,
-        "volume_24h": 19
+        "close": 18,
+        "contributors_active": 16,
+        "galaxy_score": 18,
+        "interactions": 16,
+        "posts_active": 16,
+        "sentiment": 16,
+        "social_dominance": 16,
+        "spam": 16,
+        "volume_24h": 18
       },
       "missing_features": "social_accel,contributor_accel,engagement_accel,volume_accel,social_price_divergence",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "164305",
-      "symbol": "SI",
-      "name": "Super Inu",
+      "id": "164165",
+      "symbol": "RAIN",
+      "name": "Rain",
       "data_status": "PARTIAL HISTORY",
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 2,
-        "galaxy_score": 17,
-        "spam": 1,
-        "volume_24h": 2
+        "close": 8,
+        "galaxy_score": 12,
+        "volume_24h": 8
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "141050",
+      "symbol": "SBC",
+      "name": "Stable Coin",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 11,
+        "galaxy_score": 18,
+        "volume_24h": 11
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164307",
+      "symbol": "SPACE",
+      "name": "Spacecoin",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 1,
+        "galaxy_score": 16,
+        "sentiment": 2,
+        "spam": 5,
+        "volume_24h": 1
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164281",
@@ -414,102 +554,69 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 13,
+        "close": 12,
+        "galaxy_score": 15,
+        "volume_24h": 12
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164418",
+      "symbol": "STRATO",
+      "name": "Ethereum STRATO",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 21,
+        "contributors_active": 2,
+        "galaxy_score": 25,
+        "interactions": 2,
+        "posts_active": 2,
+        "sentiment": 5,
+        "social_dominance": 23,
+        "spam": 7,
+        "volume_24h": 21
+      },
+      "missing_features": "social_dominance_change,volume_accel,galaxy_score_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164308",
+      "symbol": "TRUST",
+      "name": "Intuition",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "MISSING DAILY BARS",
+      "history_error": "",
+      "missing_fields": {
+        "close": 1,
         "galaxy_score": 16,
-        "volume_24h": 13
+        "spam": 1,
+        "volume_24h": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "164324",
-      "symbol": "TAC",
-      "name": "Tacit",
+      "id": "164095",
+      "symbol": "ZKP",
+      "name": "zkPass",
       "data_status": "PARTIAL HISTORY",
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "volume_24h": 13
+        "close": 8,
+        "galaxy_score": 13,
+        "spam": 11,
+        "volume_24h": 8
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164322",
-      "symbol": "UP",
-      "name": "Superform",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 13,
-        "galaxy_score": 17,
-        "volume_24h": 13
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "162747",
-      "symbol": "USAT",
-      "name": "USAT",
-      "data_status": "INSUFFICIENT DATA",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 10,
-        "sentiment": 15,
-        "spam": 10,
-        "volume_24h": 10
-      },
-      "missing_features": "sentiment_change",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164434",
-      "symbol": "WHOSRIGHT",
-      "name": "SOWHOSRIGHT",
-      "data_status": "INSUFFICIENT DATA",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 30,
-        "contributors_active": 17,
-        "galaxy_score": 30,
-        "interactions": 17,
-        "posts_active": 17,
-        "sentiment": 19,
-        "social_dominance": 28,
-        "spam": 19,
-        "volume_24h": 30
-      },
-      "missing_features": "social_accel,contributor_accel,engagement_accel,social_dominance_change,volume_accel,social_price_divergence,galaxy_score_change,price_change_7d,last_price,volume_daily_accel",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": ""
-    },
-    {
-      "id": "164430",
-      "symbol": "WIRED",
-      "name": "WIRED",
-      "data_status": "INSUFFICIENT DATA",
-      "priority": "MISSING DAILY BARS",
-      "history_error": "",
-      "missing_fields": {
-        "close": 28,
-        "galaxy_score": 28,
-        "sentiment": 1,
-        "spam": 3,
-        "volume_24h": 28
-      },
-      "missing_features": "volume_accel,social_price_divergence,galaxy_score_change,price_change_7d,volume_daily_accel",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164409",
@@ -519,47 +626,66 @@
       "priority": "MISSING DAILY BARS",
       "history_error": "",
       "missing_fields": {
-        "close": 24,
-        "contributors_active": 7,
-        "galaxy_score": 24,
-        "interactions": 7,
-        "posts_active": 7,
-        "sentiment": 7,
-        "social_dominance": 7,
-        "spam": 7,
-        "volume_24h": 24
+        "close": 23,
+        "contributors_active": 6,
+        "galaxy_score": 23,
+        "interactions": 6,
+        "posts_active": 6,
+        "sentiment": 6,
+        "social_dominance": 6,
+        "spam": 6,
+        "volume_24h": 23
       },
       "missing_features": "volume_accel,social_price_divergence,galaxy_score_change,price_change_7d,volume_daily_accel",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "159188",
-      "symbol": "1SOL",
-      "name": "1dollarsol",
+      "id": "161640",
+      "symbol": "0G",
+      "name": "0G",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 17
+        "volume_24h": 3
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "161698",
-      "symbol": "2Z",
-      "name": "DoubleZero",
+      "id": "299",
+      "symbol": "ADX",
+      "name": "heyAura",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 2
+        "contributors_active": 11,
+        "interactions": 11,
+        "posts_active": 11,
+        "sentiment": 11,
+        "spam": 11
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "149397",
+      "symbol": "AI",
+      "name": "Sleepless AI",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 9,
+        "spam": 22
+      },
+      "missing_features": "sentiment_change,spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "160830",
@@ -572,8 +698,26 @@
         "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "12529",
+      "symbol": "AIOZ",
+      "name": "AIOZ Network",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "contributors_active": 3,
+        "interactions": 3,
+        "posts_active": 3,
+        "sentiment": 3,
+        "spam": 3
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "75564",
@@ -583,15 +727,61 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
+        "contributors_active": 12,
+        "interactions": 12,
+        "posts_active": 12,
+        "sentiment": 12,
+        "spam": 12
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "3713",
+      "symbol": "AMP",
+      "name": "AMP Token",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 5
+      },
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "141197",
+      "symbol": "APEPE",
+      "name": "Ape and Pepe",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
         "contributors_active": 13,
         "interactions": 13,
         "posts_active": 13,
         "sentiment": 13,
-        "spam": 13
+        "spam": 14
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "162745",
+      "symbol": "APYUSD",
+      "name": "apyUSD",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 4
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "445",
@@ -601,12 +791,12 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "galaxy_score": 17,
+        "galaxy_score": 16,
         "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "74041",
@@ -619,17 +809,17 @@
         "contributors_active": 8,
         "interactions": 8,
         "posts_active": 8,
-        "sentiment": 11,
-        "spam": 14
+        "sentiment": 10,
+        "spam": 13
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "31",
-      "symbol": "BAT",
-      "name": "Basic Attention",
+      "id": "146475",
+      "symbol": "BANANA2",
+      "name": "Banana Gun",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
@@ -637,65 +827,70 @@
         "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "163275",
-      "symbol": "BATON",
-      "name": "baton",
+      "id": "12044",
+      "symbol": "BAR",
+      "name": "FC Barcelona Fan Token",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "volume_24h": 1
+        "sentiment": 2,
+        "spam": 8
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "3006",
-      "symbol": "BEL",
-      "name": "Bella Protocol",
+      "id": "2112",
+      "symbol": "BDX",
+      "name": "Beldex",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 1,
-        "spam": 5
+        "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "17185",
-      "symbol": "BGB",
-      "name": "Bitget Token",
+      "id": "147747",
+      "symbol": "BIGTIME",
+      "name": "Big Time",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 2
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "159511",
-      "symbol": "BIO",
-      "name": "Bio Protocol",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
+        "sentiment": 2,
         "spam": 4
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "552",
+      "symbol": "BORG",
+      "name": "SwissBorg",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "contributors_active": 2,
+        "interactions": 2,
+        "posts_active": 2,
+        "sentiment": 2,
+        "spam": 5
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "140077",
@@ -708,23 +903,37 @@
         "sentiment": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "271",
-      "symbol": "BTR",
-      "name": "Bitrue Coin",
+      "id": "16812",
+      "symbol": "C98",
+      "name": "Coin98",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 3,
-        "spam": 10
+        "sentiment": 2,
+        "spam": 12
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "101031",
+      "symbol": "CORE",
+      "name": "CORE",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 2
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "57562",
@@ -737,22 +946,26 @@
         "spam": 4
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "114674",
-      "symbol": "CYBER",
-      "name": "CyberConnect",
+      "id": "158164",
+      "symbol": "DBR",
+      "name": "deBridge",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 9
+        "contributors_active": 4,
+        "interactions": 4,
+        "posts_active": 4,
+        "sentiment": 5,
+        "spam": 5
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "163269",
@@ -766,31 +979,13 @@
         "spam": 3
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "157931",
-      "symbol": "EIGEN",
-      "name": "EigenCloud",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "contributors_active": 2,
-        "interactions": 2,
-        "posts_active": 2,
-        "sentiment": 2,
-        "spam": 2
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "158973",
-      "symbol": "ELSA",
-      "name": "Elsa",
+      "id": "2517",
+      "symbol": "DIA",
+      "name": "DIA",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
@@ -798,8 +993,8 @@
         "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "12563",
@@ -813,22 +1008,8 @@
         "spam": 4
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "161879",
-      "symbol": "FOLKS",
-      "name": "Folks Finance",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "spam": 5
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "7665",
@@ -842,8 +1023,23 @@
         "spam": 5
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "190",
+      "symbol": "FUN",
+      "name": "FUNtoken",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 5,
+        "spam": 9
+      },
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "72737",
@@ -856,67 +1052,95 @@
         "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "24391",
-      "symbol": "GMT",
-      "name": "GMT",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "sentiment": 2,
-        "spam": 1
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "160500",
       "symbol": "HAEDAL",
       "name": "Haedal Protocol",
-      "data_status": "INSUFFICIENT DATA",
+      "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
         "sentiment": 1,
         "spam": 1
       },
-      "missing_features": "sentiment_change",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "2263",
-      "symbol": "HUNT",
-      "name": "HUNT Token",
+      "id": "1251",
+      "symbol": "HNT",
+      "name": "Helium",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 3
+        "sentiment": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "161737",
-      "symbol": "KGEN",
-      "name": "KGEN",
+      "id": "150833",
+      "symbol": "HTX",
+      "name": "HTX DAO",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 2,
-        "spam": 3
+        "sentiment": 1,
+        "spam": 4
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "163955",
+      "symbol": "HUSS",
+      "name": "Huss",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 2
+      },
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "8102",
+      "symbol": "JUV",
+      "name": "Juventus Fan Token",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 13,
+        "spam": 18
+      },
+      "missing_features": "sentiment_change,spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "160705",
+      "symbol": "KLED",
+      "name": "KLEDAI",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 10
+      },
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "8288",
@@ -933,51 +1157,8 @@
         "spam": 12
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "114",
-      "symbol": "MANA",
-      "name": "Decentraland",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "sentiment": 2,
-        "spam": 1
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "164271",
-      "symbol": "MARSCOIN",
-      "name": "MarsCoin",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "galaxy_score": 16
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "142520",
-      "symbol": "MAV",
-      "name": "Maverick Protocol",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "spam": 1
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "161388",
@@ -990,8 +1171,8 @@
         "spam": 2
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164265",
@@ -1001,11 +1182,11 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "galaxy_score": 15
+        "galaxy_score": 14
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "14234",
@@ -1019,8 +1200,8 @@
         "spam": 5
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164300",
@@ -1030,26 +1211,58 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "galaxy_score": 17
+        "galaxy_score": 16
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "157602",
-      "symbol": "MOCA",
-      "name": "Moca Network",
+      "id": "161289",
+      "symbol": "NAORIS",
+      "name": "NaoX Protocol",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 2,
-        "spam": 2
+        "contributors_active": 5,
+        "interactions": 5,
+        "posts_active": 5,
+        "sentiment": 5,
+        "spam": 5
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "163864",
+      "symbol": "NOVAAI",
+      "name": "NovaAI",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 3,
+        "spam": 13
+      },
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "164257",
+      "symbol": "O",
+      "name": "o1.exchange",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "galaxy_score": 14
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "9335",
@@ -1062,8 +1275,69 @@
         "spam": 2
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "161826",
+      "symbol": "ON",
+      "name": "Orochi Network",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 9,
+        "spam": 12
+      },
+      "missing_features": "sentiment_change,spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "149390",
+      "symbol": "PIXEL",
+      "name": "Pixels",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 1
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "157982",
+      "symbol": "PORTO",
+      "name": "FC Porto Fan Token",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "contributors_active": 1,
+        "interactions": 1,
+        "posts_active": 1,
+        "sentiment": 9,
+        "spam": 11
+      },
+      "missing_features": "sentiment_change,spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "162051",
+      "symbol": "POWER",
+      "name": "Power Protocol",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 4
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "148812",
@@ -1076,8 +1350,8 @@
         "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "161333",
@@ -1090,23 +1364,8 @@
         "sentiment": 5
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "162597",
-      "symbol": "PUMPCADE",
-      "name": "PUMPCADE",
-      "data_status": "INSUFFICIENT DATA",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "sentiment": 1,
-        "spam": 24
-      },
-      "missing_features": "spam_change",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "73681",
@@ -1119,40 +1378,51 @@
         "sentiment": 2
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "176",
-      "symbol": "RLC",
-      "name": "iExec RLC",
+      "id": "149396",
+      "symbol": "RIF",
+      "name": "Rootstock Infrastructure Framework",
       "data_status": "INSUFFICIENT DATA",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "contributors_active": 2,
-        "interactions": 2,
-        "posts_active": 2,
-        "sentiment": 2,
-        "spam": 9
+        "sentiment": 19,
+        "spam": 12
       },
-      "missing_features": "spam_change",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "sentiment_change,spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "163837",
+      "symbol": "RITUAL",
+      "name": "Ritual",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 1
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "159167",
       "symbol": "SBTC",
       "name": "sBTC",
-      "data_status": "PARTIAL HISTORY",
+      "data_status": "INSUFFICIENT DATA",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
         "spam": 5
       },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164278",
@@ -1162,70 +1432,64 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "galaxy_score": 16
+        "galaxy_score": 15
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "163590",
-      "symbol": "SOFID",
-      "name": "SoFiUSD",
+      "id": "163495",
+      "symbol": "SN28",
+      "name": "gm",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 5
+        "contributors_active": 13,
+        "interactions": 13,
+        "posts_active": 13,
+        "sentiment": 13,
+        "social_dominance": 13,
+        "spam": 13
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "160825",
-      "symbol": "STO",
-      "name": "StakeStone",
-      "data_status": "PARTIAL HISTORY",
+      "id": "163704",
+      "symbol": "SN71",
+      "name": "Leadpoet",
+      "data_status": "INSUFFICIENT DATA",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 2,
-        "spam": 1
+        "contributors_active": 2,
+        "galaxy_score": 13,
+        "interactions": 2,
+        "posts_active": 2,
+        "sentiment": 19,
+        "spam": 30
       },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "sentiment_change,spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "64391",
-      "symbol": "SUPER",
-      "name": "SuperVerse",
-      "data_status": "PARTIAL HISTORY",
+      "id": "14851",
+      "symbol": "SPELL",
+      "name": "Spell Token",
+      "data_status": "INSUFFICIENT DATA",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 4,
-        "spam": 2
+        "sentiment": 9,
+        "spam": 17
       },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "2847",
-      "symbol": "SUSHI",
-      "name": "SUSHI",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "sentiment": 3,
-        "spam": 3
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "431",
@@ -1235,45 +1499,16 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "contributors_active": 11,
-        "interactions": 11,
-        "posts_active": 11,
-        "sentiment": 11,
+        "contributors_active": 10,
+        "interactions": 10,
+        "posts_active": 10,
+        "sentiment": 10,
         "social_dominance": 4,
-        "spam": 11
+        "spam": 10
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "162540",
-      "symbol": "TSUKI",
-      "name": "Tsuki",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "spam": 6,
-        "volume_24h": 4
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "161592",
-      "symbol": "UB",
-      "name": "Unibase",
-      "data_status": "PARTIAL HISTORY",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "sentiment": 1
-      },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "159435",
@@ -1283,25 +1518,11 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "galaxy_score": 7
+        "galaxy_score": 6
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "id": "910",
-      "symbol": "UQC",
-      "name": "Uquid Coin",
-      "data_status": "INSUFFICIENT DATA",
-      "priority": "PROVIDER FIELD GAPS",
-      "history_error": "",
-      "missing_fields": {
-        "spam": 5
-      },
-      "missing_features": "spam_change",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "162728",
@@ -1311,26 +1532,25 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 2
+        "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "48",
-      "symbol": "WAVES",
-      "name": "Waves",
-      "data_status": "PARTIAL HISTORY",
+      "id": "162056",
+      "symbol": "VOOI",
+      "name": "VOOI",
+      "data_status": "INSUFFICIENT DATA",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 7,
-        "spam": 9
+        "spam": 6
       },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "73329",
@@ -1340,26 +1560,43 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "galaxy_score": 13
+        "galaxy_score": 12
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "161603",
-      "symbol": "XDOG",
-      "name": "XDOG",
+      "id": "63640",
+      "symbol": "WKC",
+      "name": "Wiki Cat",
       "data_status": "PARTIAL HISTORY",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "sentiment": 5,
-        "spam": 15
+        "contributors_active": 9,
+        "interactions": 9,
+        "posts_active": 9,
+        "sentiment": 9,
+        "spam": 12
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "159308",
+      "symbol": "WOD",
+      "name": "World of Dypians",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "spam": 1
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "16508",
@@ -1372,8 +1609,23 @@
         "spam": 1
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "163641",
+      "symbol": "XEF",
+      "name": "Xeffy",
+      "data_status": "INSUFFICIENT DATA",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 5,
+        "spam": 1
+      },
+      "missing_features": "sentiment_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "164285",
@@ -1383,25 +1635,25 @@
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "galaxy_score": 16
+        "galaxy_score": 15
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
-      "id": "161769",
-      "symbol": "YB",
-      "name": "YieldBasis",
-      "data_status": "PARTIAL HISTORY",
+      "id": "162725",
+      "symbol": "YLDS",
+      "name": "YLDS",
+      "data_status": "INSUFFICIENT DATA",
       "priority": "PROVIDER FIELD GAPS",
       "history_error": "",
       "missing_fields": {
-        "spam": 1
+        "spam": 16
       },
-      "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "missing_features": "spam_change",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     },
     {
       "id": "53844",
@@ -1418,8 +1670,23 @@
         "spam": 2
       },
       "missing_features": "",
-      "expected_complete_day": "2026-12-30T00:00:00+00:00",
-      "latest_price_day": "2026-12-30T00:00:00+00:00"
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "161643",
+      "symbol": "ZKC",
+      "name": "Boundless",
+      "data_status": "PARTIAL HISTORY",
+      "priority": "PROVIDER FIELD GAPS",
+      "history_error": "",
+      "missing_fields": {
+        "sentiment": 8,
+        "spam": 3
+      },
+      "missing_features": "",
+      "expected_complete_day": "2026-12-31T00:00:00+00:00",
+      "latest_price_day": "2026-12-31T00:00:00+00:00"
     }
   ],
   "safety": "Diagnostic only; do not fill missing provider fields with zero, interpolate, or treat historical revisions as point-in-time data."
