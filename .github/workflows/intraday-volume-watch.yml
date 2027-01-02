@@ -1,0 +1,100 @@
+name: Intraday volume early-warning research
+
+on:
+  pull_request:
+    paths:
+      - intraday_volume_watch.py
+      - tests/test_intraday_volume_watch.py
+      - .github/workflows/intraday-volume-watch.yml
+  schedule:
+    - cron: "12 * * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish to intraday-research-data (main only)"
+        type: boolean
+        default: false
+      max_assets:
+        description: "Maximum verified altcoin pairs (1-47)"
+        default: "47"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: intraday-volume-watch
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_intraday_volume_watch.py -v
+
+  scan:
+    if: github.event_name != 'pull_request'
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check completed hourly exchange bars and replay recent history
+        env:
+          MAX_ASSETS: ${{ inputs.max_assets || '47' }}
+        run: python intraday_volume_watch.py --max-assets "$MAX_ASSETS"
+      - name: Upload intraday research report and backtest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: intraday-volume-research
+          path: intraday_output/*.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Publish latest report to dedicated research branch
+        if: github.ref_name == 'main' && (github.event_name == 'schedule' || inputs.publish)
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=intraday-research-data
+          target="refs/heads/$branch"
+          dir=$(mktemp -d)
+          trap 'git worktree remove --force "$dir" || true' EXIT
+          if git ls-remote --exit-code --heads origin "$target" >/dev/null; then
+            git fetch origin "$target"
+            git worktree add --detach "$dir" FETCH_HEAD
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+            git worktree add --detach "$dir" HEAD
+          fi
+          mkdir -p "$dir/reports"
+          cp intraday_output/intraday_watch_latest.json "$dir/reports/intraday_watch_latest.json"
+          git -C "$dir" config user.name "github-actions[bot]"
+          git -C "$dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$dir" add reports/intraday_watch_latest.json
+          if ! git -C "$dir" diff --cached --quiet; then
+            git -C "$dir" commit -m "Refresh hourly intraday volume research"
+            git -C "$dir" push origin "HEAD:$target"
+          fi
+      - name: Require validated coverage
+        run: |
+          python - <<'PY'
+          import json
+          report = json.load(open("intraday_output/intraday_watch_latest.json"))
+          if report["status"] != "AVAILABLE":
+              raise SystemExit("Hourly exchange research unavailable: " + report["status"])
+          print("Validated assets:", report["validated_assets"], "/", report["attempted"])
+          print("Candidate watches:", len(report["candidates"]))
+          print("Exploratory backtest:", report["backtest_summary"])
+          PY
