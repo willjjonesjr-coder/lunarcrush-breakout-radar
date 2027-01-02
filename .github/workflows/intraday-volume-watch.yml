@@ -4,10 +4,13 @@ on:
   pull_request:
     paths:
       - intraday_volume_watch.py
+      - intraday_schedule_gate.py
+      - tests/test_intraday_schedule_gate.py
       - tests/test_intraday_volume_watch.py
       - .github/workflows/intraday-volume-watch.yml
   schedule:
-    - cron: "12 * * * *"
+    # Two opportunities per UTC hour; the freshness gate suppresses duplicate scans.
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       publish:
@@ -33,7 +36,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m unittest discover -s tests -p test_intraday_volume_watch.py -v
+      - run: python -m unittest discover -s tests -p 'test_intraday*.py' -v
 
   scan:
     if: github.event_name != 'pull_request'
@@ -48,13 +51,36 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt
+      - name: Check if latest completed hour is already published
+        id: freshness
+        shell: bash
+        run: |
+          set -euo pipefail
+          should_scan=true
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            report="$RUNNER_TEMP/intraday-published.json"
+            if git fetch --no-tags --depth=1 origin refs/heads/intraday-research-data && \
+               git show FETCH_HEAD:reports/intraday_watch_latest.json > "$report"; then
+              if python intraday_schedule_gate.py "$report"; then
+                should_scan=false
+              fi
+            else
+              echo "::warning::Published report unavailable; attempting hourly recovery scan"
+            fi
+          else
+            echo "Manual run: freshness gate bypassed"
+          fi
+          echo "should_scan=$should_scan" >> "$GITHUB_OUTPUT"
+          echo "Hourly scan required: $should_scan" >> "$GITHUB_STEP_SUMMARY"
+      - if: steps.freshness.outputs.should_scan == 'true'
+        run: pip install -r requirements.txt
       - name: Check completed hourly exchange bars and replay recent history
+        if: steps.freshness.outputs.should_scan == 'true'
         env:
           MAX_ASSETS: ${{ inputs.max_assets || '47' }}
         run: python intraday_volume_watch.py --max-assets "$MAX_ASSETS"
       - name: Upload intraday research report and backtest
-        if: always()
+        if: always() && steps.freshness.outputs.should_scan == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: intraday-volume-research
@@ -62,7 +88,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
       - name: Publish latest report to dedicated research branch
-        if: github.ref_name == 'main' && (github.event_name == 'schedule' || inputs.publish)
+        if: steps.freshness.outputs.should_scan == 'true' && github.ref_name == 'main' && (github.event_name == 'schedule' || inputs.publish)
         shell: bash
         run: |
           set -euo pipefail
@@ -88,6 +114,7 @@ jobs:
             git -C "$dir" push origin "HEAD:$target"
           fi
       - name: Require validated coverage
+        if: steps.freshness.outputs.should_scan == 'true'
         run: |
           python - <<'PY'
           import json
