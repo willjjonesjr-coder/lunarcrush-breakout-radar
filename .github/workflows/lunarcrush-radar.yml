@@ -94,6 +94,11 @@ jobs:
             exit 1
           fi
 
+      - name: Queue volume-spike catalyst research
+        if: steps.start_date.outputs.run_scan == 'true'
+        continue-on-error: true
+        run: python catalyst_research.py
+
       - name: Prioritize vetted EMA expansion candidates
         if: steps.start_date.outputs.run_scan == 'true'
         run: python tools/ema_expansion_queue.py
@@ -259,6 +264,9 @@ jobs:
             reports/volume_acceleration_radar.csv
             reports/volume_acceleration_radar.json
             reports/volume_acceleration_coverage.json
+            reports/catalyst_research_queue.csv
+            reports/catalyst_research_queue.json
+            reports/catalyst_research_coverage.json
             reports/ema_expansion_review_queue.csv
             reports/ema_expansion_review_queue.json
             reports/ema_refresh_latest.json
