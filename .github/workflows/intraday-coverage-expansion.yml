@@ -1,0 +1,54 @@
+name: Intraday coverage expansion audit
+
+on:
+  pull_request:
+    paths:
+      - intraday_coverage_expansion.py
+      - tests/test_intraday_coverage_expansion.py
+      - .github/workflows/intraday-coverage-expansion.yml
+  workflow_dispatch:
+    inputs:
+      max_candidates:
+        description: "Unmapped research candidates to test (1-150)"
+        default: "75"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: intraday-coverage-expansion
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p 'test_intraday*py' -v
+
+  audit:
+    if: github.event_name == 'workflow_dispatch'
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Audit additional hourly pairs
+        env:
+          MAX_CANDIDATES: ${{ inputs.max_candidates }}
+        run: python intraday_coverage_expansion.py --max-candidates "$MAX_CANDIDATES"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: intraday-coverage-expansion
+          path: intraday_expansion_output/audit.json
+          if-no-files-found: warn
+          retention-days: 14
