@@ -1,0 +1,23 @@
+# Intraday volume early-warning pilot
+
+An hourly, direction-neutral research overlay, not a validated trade signal. Independent of the nightly LunarCrush scan, composite, catalyst queue and daily EMA criteria. Uses public exchange OHLCV and no new LunarCrush requests. Starts with the existing explicitly mapped USD exchange pairs with verified, contiguous daily histories and eligible radar asset IDs; BTC and ETH are not alerts. Coverage is intentionally limited, so emerging unmapped tokens (including ACU unless a mapping is independently verified later) are not covered.
+
+## Live timing and evidence
+
+Use only completed UTC hour candles, skip partial candles and require the archive through the expected latest hour. Validate OHLCV, contiguous history and at least three exact-UTC daily closing price comparisons (95% within 2%) to the stored verified daily series; fail closed on stale daily verification (more than two UTC calendar days old), stale radar identity snapshot (>48 h), invalid or missing histories, and unsupported non-USD exchange pairs. No ticker guesses. Quote turnover is approximated by candle close × base volume, **not exact USD notional, total market volume or order-book liquidity**.
+
+For each asset:
+- 1h turnover / median of the same UTC hour over the previous seven days;
+- rolling 3h turnover / median of the same three-hour UTC interval over the previous seven days; compare with the preceding non-overlapping 3h;
+- rolling 24h turnover / mean of the seven preceding non-overlapping 24h intervals, excluding the current window.
+
+**Early acceleration (experimental):** hourly multiple >=2.5, 3h multiple >=1.5, rolling 3h turnover rising vs previous 3h, and rolling 24h multiple below 2.0. Liquidity-screen floors: prior 24h baseline >=$100k, current 1h >=$25k, current 3h >=$50k in approximate exchange USD turnover. Floors are provisional, not guarantees of execution liquidity. 
+**New 24h spike:** rolling 24h crosses from below 2x to >=2x, with the same activity floors. Do not reinterpret a newly detected spike as advance notice. A prior six-hour high/low closing break with agreeing 3h price movement indicates observed bullish/bearish price action; otherwise unresolved. A volume-only event is an early activity watch, not an entry or sell recommendation. Prioritize valid daily EMA convergence/fresh cross when available; daily EMA data can be missing or conflict. Retain spam and data-quality context and check credible asset-specific news before assigning a cause.
+
+## Backtest
+
+For each liquid observation with current rolling 24h below 2x, ask whether that ratio first reaches 2x within the next six completed hours. No future bar enters the early feature. Report all pre-spike hours, same liquidity-screen hours and early alert events with six-hour asset cooldown, hit rates, lead times per asset, recall for crossings with a complete prior six-hour evaluation window, and post-next-hour-close six-hour returns by observed price direction. Right-censored outcomes are not counted as non-events. Compare samples and false positives; these are overlapping observations and today’s verified asset universe, with limited exchange history (request up to 720 hourly bars). No fitting, holdout, guaranteed historical coverage or demonstrated profitability. Revisit thresholds only after evaluating the study and collecting out-of-sample alerts.
+
+## Workflow and notifications
+
+**Intraday volume early-warning research** runs hourly at minute 12 UTC after merge; GitHub can delay scheduled runs and exchange bars can arrive late. A manual dispatch defaults to artifact-only, and publishing on main is opt-in. All runs attempt the real hourly study with current public bars; PRs execute synthetic tests only. The latest report and compact study summary are published only to the dedicated `intraday-research-data` branch (not main); the complete backtest is a workflow artifact. No new provider credentials are required. Invalid data writes explicit failure where possible; no candidate from an old or failed run should be sent. Consumers should require AVAILABLE status, completed-hour signal timestamp no more than 125 minutes old, and never reuse the same event. A separate ChatGPT conditional hourly watch reads this report, checks material news if available, suppresses repeat alerts for six hours per asset unless a new 24h crossing or material directional change is observed, and labels volume-only activity distinctly from a confirmed directional setup. These notifications are best-effort hourly, not real-time exchange push alerts. Do not alter the nightly radar workflow.
