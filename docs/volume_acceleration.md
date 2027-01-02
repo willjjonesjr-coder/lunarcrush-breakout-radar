@@ -26,3 +26,5 @@ Artifacts: `volume_acceleration_backtest.json`, `volume_acceleration_backtest.ev
 ## Case study
 
 December 29, 2026 completed-day ACU signals (published Dec 30): prior/current daily multiples ~0.83/1.47, snapshot volume ~4.03x vs previous scan, daily/weekly returns negative, spam penalty 8.57/10. The next completed close rose ~40.46%, but the snapshot may have captured early breakout activity. Preliminary December 4–January 1 analysis found larger price moves after volume acceleration, not a proven directional edge. Strict ACU-like matches were rare. Do not optimize a strategy around one exceptional asset.
+
+See [news and catalyst research](catalyst_research.md) for the balanced research queue and evidence method.
